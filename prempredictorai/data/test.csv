@@ -1,0 +1,761 @@
+season,game,week,day,date,datetime,time,home_team,away_team,home_goals,away_goals,outcome,home_xg,away_xg,xg_differential,score,game_id
+2425,2024-08-16 Manchester Utd-Fulham,1,Fri,2024-08-16,2024-08-16 20:00:00,20:00,Manchester Utd,Fulham,1.0,0.0,H,2.4,0.4,2.0,1–0,cc5b4244
+2425,2024-08-17 Ipswich Town-Liverpool,1,Sat,2024-08-17,2024-08-17 12:30:00,12:30,Ipswich Town,Liverpool,0.0,2.0,A,0.5,2.6,-2.1,0–2,a1d0d529
+2425,2024-08-17 Everton-Brighton,1,Sat,2024-08-17,2024-08-17 15:00:00,15:00,Everton,Brighton,0.0,3.0,A,0.5,1.4,-0.9,0–3,71618ace
+2425,2024-08-17 Arsenal-Wolves,1,Sat,2024-08-17,2024-08-17 15:00:00,15:00,Arsenal,Wolves,2.0,0.0,H,1.2,0.5,0.7,2–0,c0e3342a
+2425,2024-08-17 Newcastle Utd-Southampton,1,Sat,2024-08-17,2024-08-17 15:00:00,15:00,Newcastle Utd,Southampton,1.0,0.0,H,0.3,1.8,-1.5,1–0,34557647
+2425,2024-08-17 Nott'ham Forest-Bournemouth,1,Sat,2024-08-17,2024-08-17 15:00:00,15:00,Nott'ham Forest,Bournemouth,1.0,1.0,D,1.3,1.2,0.1,1–1,4efc72e4
+2425,2024-08-17 West Ham-Aston Villa,1,Sat,2024-08-17,2024-08-17 17:30:00,17:30,West Ham,Aston Villa,1.0,2.0,A,2.3,2.0,0.3,1–2,eac7c00b
+2425,2024-08-18 Brentford-Crystal Palace,1,Sun,2024-08-18,2024-08-18 14:00:00,14:00,Brentford,Crystal Palace,2.0,1.0,H,1.6,1.2,0.4,2–1,b63822b9
+2425,2024-08-18 Chelsea-Manchester City,1,Sun,2024-08-18,2024-08-18 16:30:00,16:30,Chelsea,Manchester City,0.0,2.0,A,1.0,0.8,0.2,0–2,67a0c715
+2425,2024-08-19 Leicester City-Tottenham,1,Mon,2024-08-19,2024-08-19 20:00:00,20:00,Leicester City,Tottenham,1.0,1.0,D,1.0,1.2,-0.2,1–1,62eea1d6
+2425,2024-08-24 Brighton-Manchester Utd,2,Sat,2024-08-24,2024-08-24 12:30:00,12:30,Brighton,Manchester Utd,2.0,1.0,H,2.1,1.4,0.7,2–1,fc8ab8b2
+2425,2024-08-24 Fulham-Leicester City,2,Sat,2024-08-24,2024-08-24 15:00:00,15:00,Fulham,Leicester City,2.0,1.0,H,1.8,0.6,1.2,2–1,4d0079fb
+2425,2024-08-24 Manchester City-Ipswich Town,2,Sat,2024-08-24,2024-08-24 15:00:00,15:00,Manchester City,Ipswich Town,4.0,1.0,H,3.3,0.3,3.0,4–1,a24b7a43
+2425,2024-08-24 Crystal Palace-West Ham,2,Sat,2024-08-24,2024-08-24 15:00:00,15:00,Crystal Palace,West Ham,0.0,2.0,A,1.3,1.4,-0.1,0–2,540cfb68
+2425,2024-08-24 Southampton-Nott'ham Forest,2,Sat,2024-08-24,2024-08-24 15:00:00,15:00,Southampton,Nott'ham Forest,0.0,1.0,A,0.1,2.2,-2.1,0–1,a641f3a0
+2425,2024-08-24 Tottenham-Everton,2,Sat,2024-08-24,2024-08-24 15:00:00,15:00,Tottenham,Everton,4.0,0.0,H,2.4,1.0,1.4,4–0,1eef1717
+2425,2024-08-24 Aston Villa-Arsenal,2,Sat,2024-08-24,2024-08-24 17:30:00,17:30,Aston Villa,Arsenal,0.0,2.0,A,1.2,0.9,0.3,0–2,4692171a
+2425,2024-08-25 Bournemouth-Newcastle Utd,2,Sun,2024-08-25,2024-08-25 14:00:00,14:00,Bournemouth,Newcastle Utd,1.0,1.0,D,2.2,1.6,0.6,1–1,1934f267
+2425,2024-08-25 Wolves-Chelsea,2,Sun,2024-08-25,2024-08-25 14:00:00,14:00,Wolves,Chelsea,2.0,6.0,A,1.9,1.6,0.3,2–6,e76c15c9
+2425,2024-08-25 Liverpool-Brentford,2,Sun,2024-08-25,2024-08-25 16:30:00,16:30,Liverpool,Brentford,2.0,0.0,H,2.5,0.5,2.0,2–0,09b1742e
+2425,2024-08-31 Arsenal-Brighton,3,Sat,2024-08-31,2024-08-31 12:30:00,12:30,Arsenal,Brighton,1.0,1.0,D,2.1,1.7,0.4,1–1,a843d023
+2425,2024-08-31 Brentford-Southampton,3,Sat,2024-08-31,2024-08-31 15:00:00,15:00,Brentford,Southampton,3.0,1.0,H,2.8,1.5,1.3,3–1,fec3438b
+2425,2024-08-31 Everton-Bournemouth,3,Sat,2024-08-31,2024-08-31 15:00:00,15:00,Everton,Bournemouth,2.0,3.0,A,1.8,2.4,-0.6,2–3,58bbe046
+2425,2024-08-31 Ipswich Town-Fulham,3,Sat,2024-08-31,2024-08-31 15:00:00,15:00,Ipswich Town,Fulham,1.0,1.0,D,0.4,0.9,-0.5,1–1,cec85838
+2425,2024-08-31 Leicester City-Aston Villa,3,Sat,2024-08-31,2024-08-31 15:00:00,15:00,Leicester City,Aston Villa,1.0,2.0,A,0.4,1.4,-1.0,1–2,5af68b76
+2425,2024-08-31 Nott'ham Forest-Wolves,3,Sat,2024-08-31,2024-08-31 15:00:00,15:00,Nott'ham Forest,Wolves,1.0,1.0,D,1.0,0.7,0.3,1–1,837f0304
+2425,2024-08-31 West Ham-Manchester City,3,Sat,2024-08-31,2024-08-31 17:30:00,17:30,West Ham,Manchester City,1.0,3.0,A,0.7,3.0,-2.3,1–3,97ce60d4
+2425,2024-09-01 Chelsea-Crystal Palace,3,Sun,2024-09-01,2024-09-01 13:30:00,13:30,Chelsea,Crystal Palace,1.0,1.0,D,2.4,0.5,1.9,1–1,3387c2c8
+2425,2024-09-01 Newcastle Utd-Tottenham,3,Sun,2024-09-01,2024-09-01 13:30:00,13:30,Newcastle Utd,Tottenham,2.0,1.0,H,1.8,1.2,0.6,2–1,0c994746
+2425,2024-09-01 Manchester Utd-Liverpool,3,Sun,2024-09-01,2024-09-01 16:00:00,16:00,Manchester Utd,Liverpool,0.0,3.0,A,1.4,1.8,-0.4,0–3,a7ab7a12
+2425,2024-09-14 Southampton-Manchester Utd,4,Sat,2024-09-14,2024-09-14 12:30:00,12:30,Southampton,Manchester Utd,0.0,3.0,A,1.1,2.6,-1.5,0–3,b96c3759
+2425,2024-09-14 Manchester City-Brentford,4,Sat,2024-09-14,2024-09-14 15:00:00,15:00,Manchester City,Brentford,2.0,1.0,H,2.1,1.0,1.1,2–1,54405f8a
+2425,2024-09-14 Brighton-Ipswich Town,4,Sat,2024-09-14,2024-09-14 15:00:00,15:00,Brighton,Ipswich Town,0.0,0.0,D,1.6,0.3,1.3,0–0,2ffa4354
+2425,2024-09-14 Crystal Palace-Leicester City,4,Sat,2024-09-14,2024-09-14 15:00:00,15:00,Crystal Palace,Leicester City,2.0,2.0,D,2.5,1.2,1.3,2–2,430cce12
+2425,2024-09-14 Fulham-West Ham,4,Sat,2024-09-14,2024-09-14 15:00:00,15:00,Fulham,West Ham,1.0,1.0,D,1.5,0.8,0.7,1–1,fa2b1777
+2425,2024-09-14 Liverpool-Nott'ham Forest,4,Sat,2024-09-14,2024-09-14 15:00:00,15:00,Liverpool,Nott'ham Forest,0.0,1.0,A,0.9,0.4,0.5,0–1,674bfe9e
+2425,2024-09-14 Aston Villa-Everton,4,Sat,2024-09-14,2024-09-14 17:30:00,17:30,Aston Villa,Everton,3.0,2.0,H,2.1,0.9,1.2,3–2,cdb4c33b
+2425,2024-09-14 Bournemouth-Chelsea,4,Sat,2024-09-14,2024-09-14 20:00:00,20:00,Bournemouth,Chelsea,0.0,1.0,A,1.7,0.8,0.9,0–1,456b4762
+2425,2024-09-15 Tottenham-Arsenal,4,Sun,2024-09-15,2024-09-15 14:00:00,14:00,Tottenham,Arsenal,0.0,1.0,A,0.7,0.7,0.0,0–1,17774a57
+2425,2024-09-15 Wolves-Newcastle Utd,4,Sun,2024-09-15,2024-09-15 16:30:00,16:30,Wolves,Newcastle Utd,1.0,2.0,A,1.2,1.5,-0.3,1–2,4b01981e
+2425,2024-09-21 West Ham-Chelsea,5,Sat,2024-09-21,2024-09-21 12:30:00,12:30,West Ham,Chelsea,0.0,3.0,A,0.9,2.2,-1.3,0–3,ce0fb1f5
+2425,2024-09-21 Tottenham-Brentford,5,Sat,2024-09-21,2024-09-21 15:00:00,15:00,Tottenham,Brentford,3.0,1.0,H,3.5,0.8,2.7,3–1,9511708f
+2425,2024-09-21 Southampton-Ipswich Town,5,Sat,2024-09-21,2024-09-21 15:00:00,15:00,Southampton,Ipswich Town,1.0,1.0,D,2.4,1.6,0.8,1–1,948d52cc
+2425,2024-09-21 Aston Villa-Wolves,5,Sat,2024-09-21,2024-09-21 15:00:00,15:00,Aston Villa,Wolves,3.0,1.0,H,1.7,0.5,1.2,3–1,e2b62260
+2425,2024-09-21 Leicester City-Everton,5,Sat,2024-09-21,2024-09-21 15:00:00,15:00,Leicester City,Everton,1.0,1.0,D,0.7,1.1,-0.4,1–1,4e6e1cc7
+2425,2024-09-21 Fulham-Newcastle Utd,5,Sat,2024-09-21,2024-09-21 15:00:00,15:00,Fulham,Newcastle Utd,3.0,1.0,H,2.2,1.5,0.7,3–1,de7298df
+2425,2024-09-21 Liverpool-Bournemouth,5,Sat,2024-09-21,2024-09-21 15:00:00,15:00,Liverpool,Bournemouth,3.0,0.0,H,2.0,1.1,0.9,3–0,32a9539b
+2425,2024-09-21 Crystal Palace-Manchester Utd,5,Sat,2024-09-21,2024-09-21 17:30:00,17:30,Crystal Palace,Manchester Utd,0.0,0.0,D,1.0,1.6,-0.6,0–0,929e225f
+2425,2024-09-22 Brighton-Nott'ham Forest,5,Sun,2024-09-22,2024-09-22 14:00:00,14:00,Brighton,Nott'ham Forest,2.0,2.0,D,1.0,1.4,-0.4,2–2,d701a1df
+2425,2024-09-22 Manchester City-Arsenal,5,Sun,2024-09-22,2024-09-22 16:30:00,16:30,Manchester City,Arsenal,2.0,2.0,D,2.1,0.7,1.4,2–2,d7538020
+2425,2024-09-28 Newcastle Utd-Manchester City,6,Sat,2024-09-28,2024-09-28 12:30:00,12:30,Newcastle Utd,Manchester City,1.0,1.0,D,1.6,0.9,0.7,1–1,b4df0bca
+2425,2024-09-28 Arsenal-Leicester City,6,Sat,2024-09-28,2024-09-28 15:00:00,15:00,Arsenal,Leicester City,4.0,2.0,H,4.4,0.3,4.1,4–2,2ee60ac7
+2425,2024-09-28 Brentford-West Ham,6,Sat,2024-09-28,2024-09-28 15:00:00,15:00,Brentford,West Ham,1.0,1.0,D,0.4,1.0,-0.6,1–1,9c4f2bcd
+2425,2024-09-28 Chelsea-Brighton,6,Sat,2024-09-28,2024-09-28 15:00:00,15:00,Chelsea,Brighton,4.0,2.0,H,4.2,1.1,3.1,4–2,1714cebe
+2425,2024-09-28 Everton-Crystal Palace,6,Sat,2024-09-28,2024-09-28 15:00:00,15:00,Everton,Crystal Palace,2.0,1.0,H,0.9,0.9,0.0,2–1,d47382cd
+2425,2024-09-28 Nott'ham Forest-Fulham,6,Sat,2024-09-28,2024-09-28 15:00:00,15:00,Nott'ham Forest,Fulham,0.0,1.0,A,0.8,1.3,-0.5,0–1,ee7d3371
+2425,2024-09-28 Wolves-Liverpool,6,Sat,2024-09-28,2024-09-28 17:30:00,17:30,Wolves,Liverpool,1.0,2.0,A,0.6,2.5,-1.9,1–2,f2633f1d
+2425,2024-09-29 Ipswich Town-Aston Villa,6,Sun,2024-09-29,2024-09-29 14:00:00,14:00,Ipswich Town,Aston Villa,2.0,2.0,D,1.2,0.8,0.4,2–2,ef742b9c
+2425,2024-09-29 Manchester Utd-Tottenham,6,Sun,2024-09-29,2024-09-29 16:30:00,16:30,Manchester Utd,Tottenham,0.0,3.0,A,1.0,4.4,-3.4,0–3,c4b97377
+2425,2024-09-30 Bournemouth-Southampton,6,Mon,2024-09-30,2024-09-30 20:00:00,20:00,Bournemouth,Southampton,3.0,1.0,H,1.3,0.6,0.7,3–1,04d2cc03
+2425,2024-10-05 Crystal Palace-Liverpool,7,Sat,2024-10-05,2024-10-05 12:30:00,12:30,Crystal Palace,Liverpool,0.0,1.0,A,0.6,1.4,-0.8,0–1,49ea224b
+2425,2024-10-05 West Ham-Ipswich Town,7,Sat,2024-10-05,2024-10-05 15:00:00,15:00,West Ham,Ipswich Town,4.0,1.0,H,3.6,0.6,3.0,4–1,93e19c5e
+2425,2024-10-05 Manchester City-Fulham,7,Sat,2024-10-05,2024-10-05 15:00:00,15:00,Manchester City,Fulham,3.0,2.0,H,1.6,2.6,-1.0,3–2,61d60f62
+2425,2024-10-05 Brentford-Wolves,7,Sat,2024-10-05,2024-10-05 15:00:00,15:00,Brentford,Wolves,5.0,3.0,H,4.2,1.0,3.2,5–3,909090f8
+2425,2024-10-05 Arsenal-Southampton,7,Sat,2024-10-05,2024-10-05 15:00:00,15:00,Arsenal,Southampton,3.0,1.0,H,2.8,0.6,2.2,3–1,c6439e5b
+2425,2024-10-05 Leicester City-Bournemouth,7,Sat,2024-10-05,2024-10-05 15:00:00,15:00,Leicester City,Bournemouth,1.0,0.0,H,0.8,2.1,-1.3,1–0,d153872e
+2425,2024-10-05 Everton-Newcastle Utd,7,Sat,2024-10-05,2024-10-05 17:30:00,17:30,Everton,Newcastle Utd,0.0,0.0,D,0.7,2.1,-1.4,0–0,e99a7857
+2425,2024-10-06 Aston Villa-Manchester Utd,7,Sun,2024-10-06,2024-10-06 14:00:00,14:00,Aston Villa,Manchester Utd,0.0,0.0,D,0.5,0.6,-0.1,0–0,abef5f2a
+2425,2024-10-06 Chelsea-Nott'ham Forest,7,Sun,2024-10-06,2024-10-06 14:00:00,14:00,Chelsea,Nott'ham Forest,1.0,1.0,D,2.3,0.9,1.4,1–1,b9e00aac
+2425,2024-10-06 Brighton-Tottenham,7,Sun,2024-10-06,2024-10-06 16:30:00,16:30,Brighton,Tottenham,3.0,2.0,H,1.8,1.3,0.5,3–2,dac142c7
+2425,2024-10-19 Tottenham-West Ham,8,Sat,2024-10-19,2024-10-19 12:30:00,12:30,Tottenham,West Ham,4.0,1.0,H,1.9,0.8,1.1,4–1,923bfab0
+2425,2024-10-19 Manchester Utd-Brentford,8,Sat,2024-10-19,2024-10-19 15:00:00,15:00,Manchester Utd,Brentford,2.0,1.0,H,1.3,0.9,0.4,2–1,7f2c3291
+2425,2024-10-19 Southampton-Leicester City,8,Sat,2024-10-19,2024-10-19 15:00:00,15:00,Southampton,Leicester City,2.0,3.0,A,2.1,3.1,-1.0,2–3,03d28c48
+2425,2024-10-19 Newcastle Utd-Brighton,8,Sat,2024-10-19,2024-10-19 15:00:00,15:00,Newcastle Utd,Brighton,0.0,1.0,A,2.0,1.1,0.9,0–1,48081db0
+2425,2024-10-19 Ipswich Town-Everton,8,Sat,2024-10-19,2024-10-19 15:00:00,15:00,Ipswich Town,Everton,0.0,2.0,A,1.3,1.7,-0.4,0–2,2273e126
+2425,2024-10-19 Fulham-Aston Villa,8,Sat,2024-10-19,2024-10-19 15:00:00,15:00,Fulham,Aston Villa,1.0,3.0,A,1.8,1.6,0.2,1–3,615d637e
+2425,2024-10-19 Bournemouth-Arsenal,8,Sat,2024-10-19,2024-10-19 17:30:00,17:30,Bournemouth,Arsenal,2.0,0.0,H,1.8,0.7,1.1,2–0,01e63a1f
+2425,2024-10-20 Wolves-Manchester City,8,Sun,2024-10-20,2024-10-20 14:00:00,14:00,Wolves,Manchester City,1.0,2.0,A,0.8,1.6,-0.8,1–2,90b22cd5
+2425,2024-10-20 Liverpool-Chelsea,8,Sun,2024-10-20,2024-10-20 16:30:00,16:30,Liverpool,Chelsea,2.0,1.0,H,1.9,1.0,0.9,2–1,99b4737c
+2425,2024-10-21 Nott'ham Forest-Crystal Palace,8,Mon,2024-10-21,2024-10-21 20:00:00,20:00,Nott'ham Forest,Crystal Palace,1.0,0.0,H,1.7,1.0,0.7,1–0,5ed3894e
+2425,2024-10-25 Leicester City-Nott'ham Forest,9,Fri,2024-10-25,2024-10-25 20:00:00,20:00,Leicester City,Nott'ham Forest,1.0,3.0,A,0.8,1.7,-0.9,1–3,292d8bc4
+2425,2024-10-26 Aston Villa-Bournemouth,9,Sat,2024-10-26,2024-10-26 15:00:00,15:00,Aston Villa,Bournemouth,1.0,1.0,D,1.8,0.3,1.5,1–1,bce300b2
+2425,2024-10-26 Brentford-Ipswich Town,9,Sat,2024-10-26,2024-10-26 15:00:00,15:00,Brentford,Ipswich Town,4.0,3.0,H,4.0,1.3,2.7,4–3,1fb2dcde
+2425,2024-10-26 Brighton-Wolves,9,Sat,2024-10-26,2024-10-26 15:00:00,15:00,Brighton,Wolves,2.0,2.0,D,1.3,1.3,0.0,2–2,9487e056
+2425,2024-10-26 Manchester City-Southampton,9,Sat,2024-10-26,2024-10-26 15:00:00,15:00,Manchester City,Southampton,1.0,0.0,H,2.9,0.2,2.7,1–0,b66f6389
+2425,2024-10-26 Everton-Fulham,9,Sat,2024-10-26,2024-10-26 17:30:00,17:30,Everton,Fulham,1.0,1.0,D,0.8,1.2,-0.4,1–1,1e5152bf
+2425,2024-10-27 Crystal Palace-Tottenham,9,Sun,2024-10-27,2024-10-27 14:00:00,14:00,Crystal Palace,Tottenham,1.0,0.0,H,0.8,0.7,0.1,1–0,e995d937
+2425,2024-10-27 West Ham-Manchester Utd,9,Sun,2024-10-27,2024-10-27 14:00:00,14:00,West Ham,Manchester Utd,2.0,1.0,H,2.8,2.3,0.5,2–1,38c31a07
+2425,2024-10-27 Chelsea-Newcastle Utd,9,Sun,2024-10-27,2024-10-27 14:00:00,14:00,Chelsea,Newcastle Utd,2.0,1.0,H,1.6,1.8,-0.2,2–1,33571b04
+2425,2024-10-27 Arsenal-Liverpool,9,Sun,2024-10-27,2024-10-27 16:30:00,16:30,Arsenal,Liverpool,2.0,2.0,D,0.9,0.8,0.1,2–2,68aa1099
+2425,2024-11-02 Newcastle Utd-Arsenal,10,Sat,2024-11-02,2024-11-02 12:30:00,12:30,Newcastle Utd,Arsenal,1.0,0.0,H,0.5,1.1,-0.6,1–0,cc960c22
+2425,2024-11-02 Southampton-Everton,10,Sat,2024-11-02,2024-11-02 15:00:00,15:00,Southampton,Everton,1.0,0.0,H,0.7,1.6,-0.9,1–0,2be42fdb
+2425,2024-11-02 Nott'ham Forest-West Ham,10,Sat,2024-11-02,2024-11-02 15:00:00,15:00,Nott'ham Forest,West Ham,3.0,0.0,H,2.2,0.1,2.1,3–0,c2505640
+2425,2024-11-02 Ipswich Town-Leicester City,10,Sat,2024-11-02,2024-11-02 15:00:00,15:00,Ipswich Town,Leicester City,1.0,1.0,D,1.0,1.5,-0.5,1–1,ed8f93a0
+2425,2024-11-02 Bournemouth-Manchester City,10,Sat,2024-11-02,2024-11-02 15:00:00,15:00,Bournemouth,Manchester City,2.0,1.0,H,2.0,1.6,0.4,2–1,ed970fef
+2425,2024-11-02 Liverpool-Brighton,10,Sat,2024-11-02,2024-11-02 15:00:00,15:00,Liverpool,Brighton,2.0,1.0,H,1.6,1.0,0.6,2–1,7d114c70
+2425,2024-11-02 Wolves-Crystal Palace,10,Sat,2024-11-02,2024-11-02 17:30:00,17:30,Wolves,Crystal Palace,2.0,2.0,D,1.5,2.4,-0.9,2–2,a4251fae
+2425,2024-11-03 Tottenham-Aston Villa,10,Sun,2024-11-03,2024-11-03 14:00:00,14:00,Tottenham,Aston Villa,4.0,1.0,H,2.4,1.8,0.6,4–1,8fa951f9
+2425,2024-11-03 Manchester Utd-Chelsea,10,Sun,2024-11-03,2024-11-03 16:30:00,16:30,Manchester Utd,Chelsea,1.0,1.0,D,2.0,1.1,0.9,1–1,1273ae28
+2425,2024-11-04 Fulham-Brentford,10,Mon,2024-11-04,2024-11-04 20:00:00,20:00,Fulham,Brentford,2.0,1.0,H,1.3,0.6,0.7,2–1,e1590847
+2425,2024-11-09 Wolves-Southampton,11,Sat,2024-11-09,2024-11-09 15:00:00,15:00,Wolves,Southampton,2.0,0.0,H,1.3,0.6,0.7,2–0,dbec2d40
+2425,2024-11-09 Crystal Palace-Fulham,11,Sat,2024-11-09,2024-11-09 15:00:00,15:00,Crystal Palace,Fulham,0.0,2.0,A,1.5,1.8,-0.3,0–2,d5015ba4
+2425,2024-11-09 Brentford-Bournemouth,11,Sat,2024-11-09,2024-11-09 15:00:00,15:00,Brentford,Bournemouth,3.0,2.0,H,1.5,2.6,-1.1,3–2,1c998ef5
+2425,2024-11-09 West Ham-Everton,11,Sat,2024-11-09,2024-11-09 15:00:00,15:00,West Ham,Everton,0.0,0.0,D,0.8,1.1,-0.3,0–0,a4cf40b4
+2425,2024-11-09 Brighton-Manchester City,11,Sat,2024-11-09,2024-11-09 17:30:00,17:30,Brighton,Manchester City,2.0,1.0,H,2.3,2.1,0.2,2–1,62aa7905
+2425,2024-11-09 Liverpool-Aston Villa,11,Sat,2024-11-09,2024-11-09 20:00:00,20:00,Liverpool,Aston Villa,2.0,0.0,H,2.0,1.2,0.8,2–0,737af5bf
+2425,2024-11-10 Tottenham-Ipswich Town,11,Sun,2024-11-10,2024-11-10 14:00:00,14:00,Tottenham,Ipswich Town,1.0,2.0,A,1.5,1.6,-0.1,1–2,f9b9c3c4
+2425,2024-11-10 Nott'ham Forest-Newcastle Utd,11,Sun,2024-11-10,2024-11-10 14:00:00,14:00,Nott'ham Forest,Newcastle Utd,1.0,3.0,A,0.6,1.6,-1.0,1–3,a41ce5c3
+2425,2024-11-10 Manchester Utd-Leicester City,11,Sun,2024-11-10,2024-11-10 14:00:00,14:00,Manchester Utd,Leicester City,3.0,0.0,H,0.8,0.6,0.2,3–0,35888afe
+2425,2024-11-10 Chelsea-Arsenal,11,Sun,2024-11-10,2024-11-10 16:30:00,16:30,Chelsea,Arsenal,1.0,1.0,D,1.5,1.5,0.0,1–1,2874d56e
+2425,2024-11-23 Leicester City-Chelsea,12,Sat,2024-11-23,2024-11-23 12:30:00,12:30,Leicester City,Chelsea,1.0,2.0,A,1.1,2.7,-1.6,1–2,bb885467
+2425,2024-11-23 Arsenal-Nott'ham Forest,12,Sat,2024-11-23,2024-11-23 15:00:00,15:00,Arsenal,Nott'ham Forest,3.0,0.0,H,1.2,0.3,0.9,3–0,0cb4129b
+2425,2024-11-23 Aston Villa-Crystal Palace,12,Sat,2024-11-23,2024-11-23 15:00:00,15:00,Aston Villa,Crystal Palace,2.0,2.0,D,3.0,1.3,1.7,2–2,bf2e07a1
+2425,2024-11-23 Bournemouth-Brighton,12,Sat,2024-11-23,2024-11-23 15:00:00,15:00,Bournemouth,Brighton,1.0,2.0,A,1.6,0.9,0.7,1–2,4708a5bf
+2425,2024-11-23 Everton-Brentford,12,Sat,2024-11-23,2024-11-23 15:00:00,15:00,Everton,Brentford,0.0,0.0,D,1.2,1.1,0.1,0–0,dd7675a7
+2425,2024-11-23 Fulham-Wolves,12,Sat,2024-11-23,2024-11-23 15:00:00,15:00,Fulham,Wolves,1.0,4.0,A,1.0,1.3,-0.3,1–4,ed24aeb8
+2425,2024-11-23 Manchester City-Tottenham,12,Sat,2024-11-23,2024-11-23 17:30:00,17:30,Manchester City,Tottenham,0.0,4.0,A,2.1,2.5,-0.4,0–4,c48b896c
+2425,2024-11-24 Southampton-Liverpool,12,Sun,2024-11-24,2024-11-24 14:00:00,14:00,Southampton,Liverpool,2.0,3.0,A,1.3,3.1,-1.8,2–3,eb6f8e39
+2425,2024-11-24 Ipswich Town-Manchester Utd,12,Sun,2024-11-24,2024-11-24 16:30:00,16:30,Ipswich Town,Manchester Utd,1.0,1.0,D,1.6,0.8,0.8,1–1,db1e4ea5
+2425,2024-11-25 Newcastle Utd-West Ham,12,Mon,2024-11-25,2024-11-25 20:00:00,20:00,Newcastle Utd,West Ham,0.0,2.0,A,1.6,0.9,0.7,0–2,79f46eec
+2425,2024-11-29 Brighton-Southampton,13,Fri,2024-11-29,2024-11-29 20:00:00,20:00,Brighton,Southampton,1.0,1.0,D,1.7,1.0,0.7,1–1,d38c4a31
+2425,2024-11-30 Wolves-Bournemouth,13,Sat,2024-11-30,2024-11-30 15:00:00,15:00,Wolves,Bournemouth,2.0,4.0,A,0.5,3.3,-2.8,2–4,adfb1b89
+2425,2024-11-30 Nott'ham Forest-Ipswich Town,13,Sat,2024-11-30,2024-11-30 15:00:00,15:00,Nott'ham Forest,Ipswich Town,1.0,0.0,H,1.6,0.6,1.0,1–0,ddc8856c
+2425,2024-11-30 Crystal Palace-Newcastle Utd,13,Sat,2024-11-30,2024-11-30 15:00:00,15:00,Crystal Palace,Newcastle Utd,1.0,1.0,D,1.7,0.0,1.7,1–1,a4f03af0
+2425,2024-11-30 Brentford-Leicester City,13,Sat,2024-11-30,2024-11-30 15:00:00,15:00,Brentford,Leicester City,4.0,1.0,H,2.4,1.1,1.3,4–1,f4f9a64f
+2425,2024-11-30 West Ham-Arsenal,13,Sat,2024-11-30,2024-11-30 17:30:00,17:30,West Ham,Arsenal,2.0,5.0,A,1.5,3.5,-2.0,2–5,f78bee62
+2425,2024-12-01 Chelsea-Aston Villa,13,Sun,2024-12-01,2024-12-01 13:30:00,13:30,Chelsea,Aston Villa,3.0,0.0,H,1.6,1.2,0.4,3–0,080b797b
+2425,2024-12-01 Manchester Utd-Everton,13,Sun,2024-12-01,2024-12-01 13:30:00,13:30,Manchester Utd,Everton,4.0,0.0,H,1.1,0.6,0.5,4–0,e6eef20f
+2425,2024-12-01 Tottenham-Fulham,13,Sun,2024-12-01,2024-12-01 13:30:00,13:30,Tottenham,Fulham,1.0,1.0,D,0.8,1.5,-0.7,1–1,9aaa6ed5
+2425,2024-12-01 Liverpool-Manchester City,13,Sun,2024-12-01,2024-12-01 16:00:00,16:00,Liverpool,Manchester City,2.0,0.0,H,3.4,0.8,2.6,2–0,0bd6ad44
+2425,2024-12-03 Ipswich Town-Crystal Palace,14,Tue,2024-12-03,2024-12-03 19:30:00,19:30,Ipswich Town,Crystal Palace,0.0,1.0,A,0.5,1.6,-1.1,0–1,f7a96e82
+2425,2024-12-03 Leicester City-West Ham,14,Tue,2024-12-03,2024-12-03 20:15:00,20:15,Leicester City,West Ham,3.0,1.0,H,1.7,3.0,-1.3,3–1,355fd8ce
+2425,2024-12-04 Everton-Wolves,14,Wed,2024-12-04,2024-12-04 19:30:00,19:30,Everton,Wolves,4.0,0.0,H,1.0,0.8,0.2,4–0,71f00b04
+2425,2024-12-04 Newcastle Utd-Liverpool,14,Wed,2024-12-04,2024-12-04 19:30:00,19:30,Newcastle Utd,Liverpool,3.0,3.0,D,2.1,1.9,0.2,3–3,ca898c29
+2425,2024-12-04 Manchester City-Nott'ham Forest,14,Wed,2024-12-04,2024-12-04 19:30:00,19:30,Manchester City,Nott'ham Forest,3.0,0.0,H,2.4,1.0,1.4,3–0,dedb0eee
+2425,2024-12-04 Southampton-Chelsea,14,Wed,2024-12-04,2024-12-04 19:30:00,19:30,Southampton,Chelsea,1.0,5.0,A,1.6,5.2,-3.6,1–5,e4480630
+2425,2024-12-04 Arsenal-Manchester Utd,14,Wed,2024-12-04,2024-12-04 20:15:00,20:15,Arsenal,Manchester Utd,2.0,0.0,H,2.1,0.2,1.9,2–0,9938aa27
+2425,2024-12-04 Aston Villa-Brentford,14,Wed,2024-12-04,2024-12-04 20:15:00,20:15,Aston Villa,Brentford,3.0,1.0,H,2.4,0.9,1.5,3–1,c24a734b
+2425,2024-12-05 Fulham-Brighton,14,Thu,2024-12-05,2024-12-05 19:30:00,19:30,Fulham,Brighton,3.0,1.0,H,1.1,1.4,-0.3,3–1,32aaf579
+2425,2024-12-05 Bournemouth-Tottenham,14,Thu,2024-12-05,2024-12-05 20:15:00,20:15,Bournemouth,Tottenham,1.0,0.0,H,3.5,0.9,2.6,1–0,c7e59a0a
+2425,2024-12-07 Aston Villa-Southampton,15,Sat,2024-12-07,2024-12-07 15:00:00,15:00,Aston Villa,Southampton,1.0,0.0,H,2.3,0.3,2.0,1–0,92cfde2c
+2425,2024-12-07 Brentford-Newcastle Utd,15,Sat,2024-12-07,2024-12-07 15:00:00,15:00,Brentford,Newcastle Utd,4.0,2.0,H,1.2,1.5,-0.3,4–2,1042592d
+2425,2024-12-07 Crystal Palace-Manchester City,15,Sat,2024-12-07,2024-12-07 15:00:00,15:00,Crystal Palace,Manchester City,2.0,2.0,D,1.3,1.4,-0.1,2–2,6b7fbda1
+2425,2024-12-07 Manchester Utd-Nott'ham Forest,15,Sat,2024-12-07,2024-12-07 17:30:00,17:30,Manchester Utd,Nott'ham Forest,2.0,3.0,A,1.6,0.8,0.8,2–3,08966ea6
+2425,2024-12-08 Fulham-Arsenal,15,Sun,2024-12-08,2024-12-08 14:00:00,14:00,Fulham,Arsenal,1.0,1.0,D,0.2,1.8,-1.6,1–1,038dfa98
+2425,2024-12-08 Ipswich Town-Bournemouth,15,Sun,2024-12-08,2024-12-08 14:00:00,14:00,Ipswich Town,Bournemouth,1.0,2.0,A,1.3,3.2,-1.9,1–2,392c7b1f
+2425,2024-12-08 Leicester City-Brighton,15,Sun,2024-12-08,2024-12-08 14:00:00,14:00,Leicester City,Brighton,2.0,2.0,D,1.3,1.5,-0.2,2–2,7b549f8f
+2425,2024-12-08 Tottenham-Chelsea,15,Sun,2024-12-08,2024-12-08 16:30:00,16:30,Tottenham,Chelsea,3.0,4.0,A,2.8,2.8,0.0,3–4,abff9b73
+2425,2024-12-09 West Ham-Wolves,15,Mon,2024-12-09,2024-12-09 20:00:00,20:00,West Ham,Wolves,2.0,1.0,H,1.0,1.4,-0.4,2–1,4d72ec87
+2425,2024-12-14 Wolves-Ipswich Town,16,Sat,2024-12-14,2024-12-14 15:00:00,15:00,Wolves,Ipswich Town,1.0,2.0,A,1.3,1.1,0.2,1–2,46d52e33
+2425,2024-12-14 Newcastle Utd-Leicester City,16,Sat,2024-12-14,2024-12-14 15:00:00,15:00,Newcastle Utd,Leicester City,4.0,0.0,H,3.8,0.2,3.6,4–0,0b6fe43f
+2425,2024-12-14 Arsenal-Everton,16,Sat,2024-12-14,2024-12-14 15:00:00,15:00,Arsenal,Everton,0.0,0.0,D,1.2,0.1,1.1,0–0,32aa9e8e
+2425,2024-12-14 Liverpool-Fulham,16,Sat,2024-12-14,2024-12-14 15:00:00,15:00,Liverpool,Fulham,2.0,2.0,D,2.1,1.2,0.9,2–2,a436996c
+2425,2024-12-14 Nott'ham Forest-Aston Villa,16,Sat,2024-12-14,2024-12-14 17:30:00,17:30,Nott'ham Forest,Aston Villa,2.0,1.0,H,1.7,0.4,1.3,2–1,26926fd3
+2425,2024-12-15 Brighton-Crystal Palace,16,Sun,2024-12-15,2024-12-15 14:00:00,14:00,Brighton,Crystal Palace,1.0,3.0,A,1.0,2.2,-1.2,1–3,c8314a05
+2425,2024-12-15 Manchester City-Manchester Utd,16,Sun,2024-12-15,2024-12-15 16:30:00,16:30,Manchester City,Manchester Utd,1.0,2.0,A,0.9,2.1,-1.2,1–2,3d772028
+2425,2024-12-15 Chelsea-Brentford,16,Sun,2024-12-15,2024-12-15 19:00:00,19:00,Chelsea,Brentford,2.0,1.0,H,2.2,1.6,0.6,2–1,5f0803f7
+2425,2024-12-15 Southampton-Tottenham,16,Sun,2024-12-15,2024-12-15 19:00:00,19:00,Southampton,Tottenham,0.0,5.0,A,0.8,2.3,-1.5,0–5,37afd6da
+2425,2024-12-16 Bournemouth-West Ham,16,Mon,2024-12-16,2024-12-16 20:00:00,20:00,Bournemouth,West Ham,1.0,1.0,D,1.9,2.1,-0.2,1–1,49cd674b
+2425,2024-12-21 Aston Villa-Manchester City,17,Sat,2024-12-21,2024-12-21 12:30:00,12:30,Aston Villa,Manchester City,2.0,1.0,H,1.6,1.0,0.6,2–1,ce9dc982
+2425,2024-12-21 West Ham-Brighton,17,Sat,2024-12-21,2024-12-21 15:00:00,15:00,West Ham,Brighton,1.0,1.0,D,1.2,0.9,0.3,1–1,04be8e87
+2425,2024-12-21 Brentford-Nott'ham Forest,17,Sat,2024-12-21,2024-12-21 15:00:00,15:00,Brentford,Nott'ham Forest,0.0,2.0,A,0.7,0.9,-0.2,0–2,1c60d037
+2425,2024-12-21 Ipswich Town-Newcastle Utd,17,Sat,2024-12-21,2024-12-21 15:00:00,15:00,Ipswich Town,Newcastle Utd,0.0,4.0,A,0.7,2.3,-1.6,0–4,764fc51e
+2425,2024-12-21 Crystal Palace-Arsenal,17,Sat,2024-12-21,2024-12-21 17:30:00,17:30,Crystal Palace,Arsenal,1.0,5.0,A,1.6,2.5,-0.9,1–5,5e7aa707
+2425,2024-12-22 Manchester Utd-Bournemouth,17,Sun,2024-12-22,2024-12-22 14:00:00,14:00,Manchester Utd,Bournemouth,0.0,3.0,A,2.2,1.6,0.6,0–3,8381ba53
+2425,2024-12-22 Leicester City-Wolves,17,Sun,2024-12-22,2024-12-22 14:00:00,14:00,Leicester City,Wolves,0.0,3.0,A,0.8,1.1,-0.3,0–3,ecd6cb1d
+2425,2024-12-22 Everton-Chelsea,17,Sun,2024-12-22,2024-12-22 14:00:00,14:00,Everton,Chelsea,0.0,0.0,D,1.0,1.2,-0.2,0–0,de72140c
+2425,2024-12-22 Fulham-Southampton,17,Sun,2024-12-22,2024-12-22 14:00:00,14:00,Fulham,Southampton,0.0,0.0,D,0.9,0.3,0.6,0–0,ba3fcb1e
+2425,2024-12-22 Tottenham-Liverpool,17,Sun,2024-12-22,2024-12-22 16:30:00,16:30,Tottenham,Liverpool,3.0,6.0,A,1.3,5.6,-4.3,3–6,1e1cea4c
+2425,2024-12-26 Manchester City-Everton,18,Thu,2024-12-26,2024-12-26 12:30:00,12:30,Manchester City,Everton,1.0,1.0,D,2.1,0.7,1.4,1–1,87f2d794
+2425,2024-12-26 Bournemouth-Crystal Palace,18,Thu,2024-12-26,2024-12-26 15:00:00,15:00,Bournemouth,Crystal Palace,0.0,0.0,D,1.4,0.4,1.0,0–0,886ca6b3
+2425,2024-12-26 Chelsea-Fulham,18,Thu,2024-12-26,2024-12-26 15:00:00,15:00,Chelsea,Fulham,1.0,2.0,A,1.1,1.8,-0.7,1–2,03d6159c
+2425,2024-12-26 Newcastle Utd-Aston Villa,18,Thu,2024-12-26,2024-12-26 15:00:00,15:00,Newcastle Utd,Aston Villa,3.0,0.0,H,2.7,0.3,2.4,3–0,9985f304
+2425,2024-12-26 Nott'ham Forest-Tottenham,18,Thu,2024-12-26,2024-12-26 15:00:00,15:00,Nott'ham Forest,Tottenham,1.0,0.0,H,1.1,0.9,0.2,1–0,eb738106
+2425,2024-12-26 Southampton-West Ham,18,Thu,2024-12-26,2024-12-26 15:00:00,15:00,Southampton,West Ham,0.0,1.0,A,1.4,1.7,-0.3,0–1,8050686b
+2425,2024-12-26 Wolves-Manchester Utd,18,Thu,2024-12-26,2024-12-26 17:30:00,17:30,Wolves,Manchester Utd,2.0,0.0,H,0.9,0.4,0.5,2–0,77bcad49
+2425,2024-12-26 Liverpool-Leicester City,18,Thu,2024-12-26,2024-12-26 20:00:00,20:00,Liverpool,Leicester City,3.0,1.0,H,2.0,0.3,1.7,3–1,1f604fbd
+2425,2024-12-27 Brighton-Brentford,18,Fri,2024-12-27,2024-12-27 19:30:00,19:30,Brighton,Brentford,0.0,0.0,D,1.3,1.1,0.2,0–0,15b10b33
+2425,2024-12-27 Arsenal-Ipswich Town,18,Fri,2024-12-27,2024-12-27 20:15:00,20:15,Arsenal,Ipswich Town,1.0,0.0,H,1.8,0.2,1.6,1–0,668dad03
+2425,2024-12-29 Leicester City-Manchester City,19,Sun,2024-12-29,2024-12-29 14:30:00,14:30,Leicester City,Manchester City,0.0,2.0,A,1.3,1.3,0.0,0–2,8bbb6d95
+2425,2024-12-29 Crystal Palace-Southampton,19,Sun,2024-12-29,2024-12-29 15:00:00,15:00,Crystal Palace,Southampton,2.0,1.0,H,2.0,0.9,1.1,2–1,6d06b29c
+2425,2024-12-29 Everton-Nott'ham Forest,19,Sun,2024-12-29,2024-12-29 15:00:00,15:00,Everton,Nott'ham Forest,0.0,2.0,A,0.9,1.5,-0.6,0–2,5fa986dc
+2425,2024-12-29 Fulham-Bournemouth,19,Sun,2024-12-29,2024-12-29 15:00:00,15:00,Fulham,Bournemouth,2.0,2.0,D,1.1,2.0,-0.9,2–2,4b4023dc
+2425,2024-12-29 Tottenham-Wolves,19,Sun,2024-12-29,2024-12-29 15:00:00,15:00,Tottenham,Wolves,2.0,2.0,D,2.2,0.7,1.5,2–2,3d2ef5b4
+2425,2024-12-29 West Ham-Liverpool,19,Sun,2024-12-29,2024-12-29 17:15:00,17:15,West Ham,Liverpool,0.0,5.0,A,0.4,3.1,-2.7,0–5,c1a66ac0
+2425,2024-12-30 Aston Villa-Brighton,19,Mon,2024-12-30,2024-12-30 19:45:00,19:45,Aston Villa,Brighton,2.0,2.0,D,1.8,1.1,0.7,2–2,5e8340e9
+2425,2024-12-30 Ipswich Town-Chelsea,19,Mon,2024-12-30,2024-12-30 19:45:00,19:45,Ipswich Town,Chelsea,2.0,0.0,H,1.6,2.0,-0.4,2–0,88073205
+2425,2024-12-30 Manchester Utd-Newcastle Utd,19,Mon,2024-12-30,2024-12-30 20:00:00,20:00,Manchester Utd,Newcastle Utd,0.0,2.0,A,0.8,1.9,-1.1,0–2,8cff7a63
+2425,2025-01-01 Brentford-Arsenal,19,Wed,2025-01-01,2025-01-01 17:30:00,17:30,Brentford,Arsenal,1.0,3.0,A,0.3,1.9,-1.6,1–3,7e6892e4
+2425,2025-01-04 Tottenham-Newcastle Utd,20,Sat,2025-01-04,2025-01-04 12:30:00,12:30,Tottenham,Newcastle Utd,1.0,2.0,A,0.9,2.5,-1.6,1–2,be247ac3
+2425,2025-01-04 Aston Villa-Leicester City,20,Sat,2025-01-04,2025-01-04 15:00:00,15:00,Aston Villa,Leicester City,2.0,1.0,H,1.4,0.4,1.0,2–1,f5ae8d7d
+2425,2025-01-04 Bournemouth-Everton,20,Sat,2025-01-04,2025-01-04 15:00:00,15:00,Bournemouth,Everton,1.0,0.0,H,1.8,0.7,1.1,1–0,43f0c302
+2425,2025-01-04 Crystal Palace-Chelsea,20,Sat,2025-01-04,2025-01-04 15:00:00,15:00,Crystal Palace,Chelsea,1.0,1.0,D,1.1,1.2,-0.1,1–1,cd9861d5
+2425,2025-01-04 Manchester City-West Ham,20,Sat,2025-01-04,2025-01-04 15:00:00,15:00,Manchester City,West Ham,4.0,1.0,H,1.9,1.4,0.5,4–1,d7773a4c
+2425,2025-01-04 Southampton-Brentford,20,Sat,2025-01-04,2025-01-04 15:00:00,15:00,Southampton,Brentford,0.0,5.0,A,0.3,4.4,-4.1,0–5,36fc576a
+2425,2025-01-04 Brighton-Arsenal,20,Sat,2025-01-04,2025-01-04 17:30:00,17:30,Brighton,Arsenal,1.0,1.0,D,1.5,0.9,0.6,1–1,52186da4
+2425,2025-01-05 Fulham-Ipswich Town,20,Sun,2025-01-05,2025-01-05 14:00:00,14:00,Fulham,Ipswich Town,2.0,2.0,D,2.2,1.5,0.7,2–2,8b69ef69
+2425,2025-01-05 Liverpool-Manchester Utd,20,Sun,2025-01-05,2025-01-05 16:30:00,16:30,Liverpool,Manchester Utd,2.0,2.0,D,2.7,1.0,1.7,2–2,4cef863f
+2425,2025-01-06 Wolves-Nott'ham Forest,20,Mon,2025-01-06,2025-01-06 20:00:00,20:00,Wolves,Nott'ham Forest,0.0,3.0,A,1.5,2.1,-0.6,0–3,56c4250a
+2425,2025-01-14 Brentford-Manchester City,21,Tue,2025-01-14,2025-01-14 19:30:00,19:30,Brentford,Manchester City,2.0,2.0,D,2.5,2.2,0.3,2–2,68c2e6b8
+2425,2025-01-14 Chelsea-Bournemouth,21,Tue,2025-01-14,2025-01-14 19:30:00,19:30,Chelsea,Bournemouth,2.0,2.0,D,2.5,1.2,1.3,2–2,fff671a9
+2425,2025-01-14 West Ham-Fulham,21,Tue,2025-01-14,2025-01-14 19:30:00,19:30,West Ham,Fulham,3.0,2.0,H,1.0,1.7,-0.7,3–2,c6168c73
+2425,2025-01-14 Nott'ham Forest-Liverpool,21,Tue,2025-01-14,2025-01-14 20:00:00,20:00,Nott'ham Forest,Liverpool,1.0,1.0,D,0.3,2.0,-1.7,1–1,118f8df8
+2425,2025-01-15 Newcastle Utd-Wolves,21,Wed,2025-01-15,2025-01-15 19:30:00,19:30,Newcastle Utd,Wolves,3.0,0.0,H,2.1,1.6,0.5,3–0,535d70d7
+2425,2025-01-15 Everton-Aston Villa,21,Wed,2025-01-15,2025-01-15 19:30:00,19:30,Everton,Aston Villa,0.0,1.0,A,1.1,1.2,-0.1,0–1,3e70b855
+2425,2025-01-15 Leicester City-Crystal Palace,21,Wed,2025-01-15,2025-01-15 19:30:00,19:30,Leicester City,Crystal Palace,0.0,2.0,A,1.7,1.8,-0.1,0–2,99eb6105
+2425,2025-01-15 Arsenal-Tottenham,21,Wed,2025-01-15,2025-01-15 20:00:00,20:00,Arsenal,Tottenham,2.0,1.0,H,1.4,0.8,0.6,2–1,ee9ce5e2
+2425,2025-01-16 Ipswich Town-Brighton,21,Thu,2025-01-16,2025-01-16 19:30:00,19:30,Ipswich Town,Brighton,0.0,2.0,A,0.3,1.0,-0.7,0–2,ace86fcc
+2425,2025-01-16 Manchester Utd-Southampton,21,Thu,2025-01-16,2025-01-16 20:00:00,20:00,Manchester Utd,Southampton,3.0,1.0,H,3.4,1.4,2.0,3–1,f443a602
+2425,2025-01-18 Newcastle Utd-Bournemouth,22,Sat,2025-01-18,2025-01-18 12:30:00,12:30,Newcastle Utd,Bournemouth,1.0,4.0,A,0.8,2.0,-1.2,1–4,99d11a39
+2425,2025-01-18 Brentford-Liverpool,22,Sat,2025-01-18,2025-01-18 15:00:00,15:00,Brentford,Liverpool,0.0,2.0,A,0.7,3.4,-2.7,0–2,5e8445c1
+2425,2025-01-18 Leicester City-Fulham,22,Sat,2025-01-18,2025-01-18 15:00:00,15:00,Leicester City,Fulham,0.0,2.0,A,0.6,2.0,-1.4,0–2,bc3ae18e
+2425,2025-01-18 West Ham-Crystal Palace,22,Sat,2025-01-18,2025-01-18 15:00:00,15:00,West Ham,Crystal Palace,0.0,2.0,A,0.3,1.3,-1.0,0–2,03ac4a9c
+2425,2025-01-18 Arsenal-Aston Villa,22,Sat,2025-01-18,2025-01-18 17:30:00,17:30,Arsenal,Aston Villa,2.0,2.0,D,1.3,1.0,0.3,2–2,1fdaaaba
+2425,2025-01-19 Everton-Tottenham,22,Sun,2025-01-19,2025-01-19 14:00:00,14:00,Everton,Tottenham,3.0,2.0,H,1.8,1.1,0.7,3–2,e9f61cb0
+2425,2025-01-19 Manchester Utd-Brighton,22,Sun,2025-01-19,2025-01-19 14:00:00,14:00,Manchester Utd,Brighton,1.0,3.0,A,1.5,1.9,-0.4,1–3,45028d5b
+2425,2025-01-19 Nott'ham Forest-Southampton,22,Sun,2025-01-19,2025-01-19 14:00:00,14:00,Nott'ham Forest,Southampton,3.0,2.0,H,1.8,0.9,0.9,3–2,e0f90407
+2425,2025-01-19 Ipswich Town-Manchester City,22,Sun,2025-01-19,2025-01-19 16:30:00,16:30,Ipswich Town,Manchester City,0.0,6.0,A,0.5,3.0,-2.5,0–6,6c829b8f
+2425,2025-01-20 Chelsea-Wolves,22,Mon,2025-01-20,2025-01-20 20:00:00,20:00,Chelsea,Wolves,3.0,1.0,H,3.1,0.8,2.3,3–1,e62cfa12
+2425,2025-01-25 Bournemouth-Nott'ham Forest,23,Sat,2025-01-25,2025-01-25 15:00:00,15:00,Bournemouth,Nott'ham Forest,5.0,0.0,H,1.7,1.0,0.7,5–0,efa8ddd7
+2425,2025-01-25 Southampton-Newcastle Utd,23,Sat,2025-01-25,2025-01-25 15:00:00,15:00,Southampton,Newcastle Utd,1.0,3.0,A,0.8,2.9,-2.1,1–3,7d05223b
+2425,2025-01-25 Brighton-Everton,23,Sat,2025-01-25,2025-01-25 15:00:00,15:00,Brighton,Everton,0.0,1.0,A,0.7,0.8,-0.1,0–1,b54aac79
+2425,2025-01-25 Liverpool-Ipswich Town,23,Sat,2025-01-25,2025-01-25 15:00:00,15:00,Liverpool,Ipswich Town,4.0,1.0,H,2.0,0.5,1.5,4–1,ee59115f
+2425,2025-01-25 Wolves-Arsenal,23,Sat,2025-01-25,2025-01-25 15:00:00,15:00,Wolves,Arsenal,0.0,1.0,A,0.7,1.0,-0.3,0–1,0b39252e
+2425,2025-01-25 Manchester City-Chelsea,23,Sat,2025-01-25,2025-01-25 17:30:00,17:30,Manchester City,Chelsea,3.0,1.0,H,2.2,1.8,0.4,3–1,bfd54040
+2425,2025-01-26 Crystal Palace-Brentford,23,Sun,2025-01-26,2025-01-26 14:00:00,14:00,Crystal Palace,Brentford,1.0,2.0,A,1.1,1.3,-0.2,1–2,68d6e8fe
+2425,2025-01-26 Tottenham-Leicester City,23,Sun,2025-01-26,2025-01-26 14:00:00,14:00,Tottenham,Leicester City,1.0,2.0,A,1.0,1.6,-0.6,1–2,8226bca2
+2425,2025-01-26 Aston Villa-West Ham,23,Sun,2025-01-26,2025-01-26 16:30:00,16:30,Aston Villa,West Ham,1.0,1.0,D,0.9,1.3,-0.4,1–1,bb05246c
+2425,2025-01-26 Fulham-Manchester Utd,23,Sun,2025-01-26,2025-01-26 19:00:00,19:00,Fulham,Manchester Utd,0.0,1.0,A,0.7,0.3,0.4,0–1,eb14e391
+2425,2025-02-01 Nott'ham Forest-Brighton,24,Sat,2025-02-01,2025-02-01 12:30:00,12:30,Nott'ham Forest,Brighton,7.0,0.0,H,3.3,0.9,2.4,7–0,897ab235
+2425,2025-02-01 Bournemouth-Liverpool,24,Sat,2025-02-01,2025-02-01 15:00:00,15:00,Bournemouth,Liverpool,0.0,2.0,A,1.6,2.5,-0.9,0–2,886603cd
+2425,2025-02-01 Everton-Leicester City,24,Sat,2025-02-01,2025-02-01 15:00:00,15:00,Everton,Leicester City,4.0,0.0,H,2.5,0.3,2.2,4–0,475670fb
+2425,2025-02-01 Ipswich Town-Southampton,24,Sat,2025-02-01,2025-02-01 15:00:00,15:00,Ipswich Town,Southampton,1.0,2.0,A,1.8,0.9,0.9,1–2,1098cac0
+2425,2025-02-01 Newcastle Utd-Fulham,24,Sat,2025-02-01,2025-02-01 15:00:00,15:00,Newcastle Utd,Fulham,1.0,2.0,A,0.8,1.6,-0.8,1–2,5ec3f48b
+2425,2025-02-01 Wolves-Aston Villa,24,Sat,2025-02-01,2025-02-01 17:30:00,17:30,Wolves,Aston Villa,2.0,0.0,H,1.6,0.4,1.2,2–0,693ab427
+2425,2025-02-02 Manchester Utd-Crystal Palace,24,Sun,2025-02-02,2025-02-02 14:00:00,14:00,Manchester Utd,Crystal Palace,0.0,2.0,A,1.1,2.6,-1.5,0–2,83dba981
+2425,2025-02-02 Brentford-Tottenham,24,Sun,2025-02-02,2025-02-02 14:00:00,14:00,Brentford,Tottenham,0.0,2.0,A,2.1,0.8,1.3,0–2,7193a229
+2425,2025-02-02 Arsenal-Manchester City,24,Sun,2025-02-02,2025-02-02 16:30:00,16:30,Arsenal,Manchester City,5.0,1.0,H,1.0,0.8,0.2,5–1,2906e921
+2425,2025-02-03 Chelsea-West Ham,24,Mon,2025-02-03,2025-02-03 20:00:00,20:00,Chelsea,West Ham,2.0,1.0,H,1.6,1.2,0.4,2–1,ed7df9b1
+2425,2025-02-12 Everton-Liverpool,15,Wed,2025-02-12,2025-02-12 19:30:00,19:30,Everton,Liverpool,2.0,2.0,D,1.0,0.6,0.4,2–2,92627434
+2425,2025-02-14 Brighton-Chelsea,25,Fri,2025-02-14,2025-02-14 20:00:00,20:00,Brighton,Chelsea,3.0,0.0,H,1.4,0.5,0.9,3–0,ed780e1d
+2425,2025-02-15 Leicester City-Arsenal,25,Sat,2025-02-15,2025-02-15 12:30:00,12:30,Leicester City,Arsenal,0.0,2.0,A,0.2,1.4,-1.2,0–2,af8aa0dd
+2425,2025-02-15 Southampton-Bournemouth,25,Sat,2025-02-15,2025-02-15 15:00:00,15:00,Southampton,Bournemouth,1.0,3.0,A,0.8,1.2,-0.4,1–3,ce3da486
+2425,2025-02-15 Manchester City-Newcastle Utd,25,Sat,2025-02-15,2025-02-15 15:00:00,15:00,Manchester City,Newcastle Utd,4.0,0.0,H,1.9,0.5,1.4,4–0,8c51fa01
+2425,2025-02-15 West Ham-Brentford,25,Sat,2025-02-15,2025-02-15 15:00:00,15:00,West Ham,Brentford,0.0,1.0,A,0.8,1.6,-0.8,0–1,79406a7e
+2425,2025-02-15 Aston Villa-Ipswich Town,25,Sat,2025-02-15,2025-02-15 15:00:00,15:00,Aston Villa,Ipswich Town,1.0,1.0,D,2.4,0.4,2.0,1–1,06fee8c4
+2425,2025-02-15 Fulham-Nott'ham Forest,25,Sat,2025-02-15,2025-02-15 15:00:00,15:00,Fulham,Nott'ham Forest,2.0,1.0,H,2.1,0.4,1.7,2–1,5968d7ad
+2425,2025-02-15 Crystal Palace-Everton,25,Sat,2025-02-15,2025-02-15 17:30:00,17:30,Crystal Palace,Everton,1.0,2.0,A,1.6,0.9,0.7,1–2,35ee3617
+2425,2025-02-16 Liverpool-Wolves,25,Sun,2025-02-16,2025-02-16 14:00:00,14:00,Liverpool,Wolves,2.0,1.0,H,1.7,1.5,0.2,2–1,6a917c79
+2425,2025-02-16 Tottenham-Manchester Utd,25,Sun,2025-02-16,2025-02-16 16:30:00,16:30,Tottenham,Manchester Utd,1.0,0.0,H,2.2,1.5,0.7,1–0,09db2a2f
+2425,2025-02-19 Aston Villa-Liverpool,29,Wed,2025-02-19,2025-02-19 19:30:00,19:30,Aston Villa,Liverpool,2.0,2.0,D,0.6,2.5,-1.9,2–2,39c7b656
+2425,2025-02-21 Leicester City-Brentford,26,Fri,2025-02-21,2025-02-21 20:00:00,20:00,Leicester City,Brentford,0.0,4.0,A,0.5,1.5,-1.0,0–4,da5a149a
+2425,2025-02-22 Everton-Manchester Utd,26,Sat,2025-02-22,2025-02-22 12:30:00,12:30,Everton,Manchester Utd,2.0,2.0,D,1.6,0.4,1.2,2–2,e5b45c4d
+2425,2025-02-22 Fulham-Crystal Palace,26,Sat,2025-02-22,2025-02-22 15:00:00,15:00,Fulham,Crystal Palace,0.0,2.0,A,0.2,1.3,-1.1,0–2,7289bcdf
+2425,2025-02-22 Southampton-Brighton,26,Sat,2025-02-22,2025-02-22 15:00:00,15:00,Southampton,Brighton,0.0,4.0,A,0.1,3.9,-3.8,0–4,e757bea1
+2425,2025-02-22 Ipswich Town-Tottenham,26,Sat,2025-02-22,2025-02-22 15:00:00,15:00,Ipswich Town,Tottenham,1.0,4.0,A,1.1,1.7,-0.6,1–4,7853cd1a
+2425,2025-02-22 Arsenal-West Ham,26,Sat,2025-02-22,2025-02-22 15:00:00,15:00,Arsenal,West Ham,0.0,1.0,A,1.2,1.1,0.1,0–1,e511e91c
+2425,2025-02-22 Bournemouth-Wolves,26,Sat,2025-02-22,2025-02-22 15:00:00,15:00,Bournemouth,Wolves,0.0,1.0,A,0.9,2.0,-1.1,0–1,ccdda6d3
+2425,2025-02-22 Aston Villa-Chelsea,26,Sat,2025-02-22,2025-02-22 17:30:00,17:30,Aston Villa,Chelsea,2.0,1.0,H,2.3,2.3,0.0,2–1,5109d405
+2425,2025-02-23 Newcastle Utd-Nott'ham Forest,26,Sun,2025-02-23,2025-02-23 14:00:00,14:00,Newcastle Utd,Nott'ham Forest,4.0,3.0,H,2.9,1.7,1.2,4–3,93caf0bc
+2425,2025-02-23 Manchester City-Liverpool,26,Sun,2025-02-23,2025-02-23 16:30:00,16:30,Manchester City,Liverpool,0.0,2.0,A,0.6,0.7,-0.1,0–2,e51a316b
+2425,2025-02-25 Crystal Palace-Aston Villa,27,Tue,2025-02-25,2025-02-25 19:30:00,19:30,Crystal Palace,Aston Villa,4.0,1.0,H,4.3,0.4,3.9,4–1,0a97629a
+2425,2025-02-25 Wolves-Fulham,27,Tue,2025-02-25,2025-02-25 19:30:00,19:30,Wolves,Fulham,1.0,2.0,A,1.3,1.7,-0.4,1–2,7aecfc4c
+2425,2025-02-25 Brighton-Bournemouth,27,Tue,2025-02-25,2025-02-25 19:30:00,19:30,Brighton,Bournemouth,2.0,1.0,H,2.4,1.5,0.9,2–1,fade9277
+2425,2025-02-25 Chelsea-Southampton,27,Tue,2025-02-25,2025-02-25 20:15:00,20:15,Chelsea,Southampton,4.0,0.0,H,2.4,0.7,1.7,4–0,21d4a457
+2425,2025-02-26 Nott'ham Forest-Arsenal,27,Wed,2025-02-26,2025-02-26 19:30:00,19:30,Nott'ham Forest,Arsenal,0.0,0.0,D,0.4,1.0,-0.6,0–0,d4387bc1
+2425,2025-02-26 Manchester Utd-Ipswich Town,27,Wed,2025-02-26,2025-02-26 19:30:00,19:30,Manchester Utd,Ipswich Town,3.0,2.0,H,0.7,1.4,-0.7,3–2,bf6aa8ee
+2425,2025-02-26 Tottenham-Manchester City,27,Wed,2025-02-26,2025-02-26 19:30:00,19:30,Tottenham,Manchester City,0.0,1.0,A,1.3,2.1,-0.8,0–1,3b8160bd
+2425,2025-02-26 Brentford-Everton,27,Wed,2025-02-26,2025-02-26 19:30:00,19:30,Brentford,Everton,1.0,1.0,D,1.4,1.5,-0.1,1–1,1218933c
+2425,2025-02-26 Liverpool-Newcastle Utd,27,Wed,2025-02-26,2025-02-26 20:15:00,20:15,Liverpool,Newcastle Utd,2.0,0.0,H,1.7,0.2,1.5,2–0,a0975f8c
+2425,2025-02-27 West Ham-Leicester City,27,Thu,2025-02-27,2025-02-27 20:00:00,20:00,West Ham,Leicester City,2.0,0.0,H,1.3,0.4,0.9,2–0,08b1b7de
+2425,2025-03-08 Nott'ham Forest-Manchester City,28,Sat,2025-03-08,2025-03-08 12:30:00,12:30,Nott'ham Forest,Manchester City,1.0,0.0,H,0.7,0.9,-0.2,1–0,d53c0405
+2425,2025-03-08 Brighton-Fulham,28,Sat,2025-03-08,2025-03-08 15:00:00,15:00,Brighton,Fulham,2.0,1.0,H,1.5,0.9,0.6,2–1,fb4bb61d
+2425,2025-03-08 Crystal Palace-Ipswich Town,28,Sat,2025-03-08,2025-03-08 15:00:00,15:00,Crystal Palace,Ipswich Town,1.0,0.0,H,3.2,1.5,1.7,1–0,b1ad79e4
+2425,2025-03-08 Liverpool-Southampton,28,Sat,2025-03-08,2025-03-08 15:00:00,15:00,Liverpool,Southampton,3.0,1.0,H,3.9,0.4,3.5,3–1,049341ab
+2425,2025-03-08 Brentford-Aston Villa,28,Sat,2025-03-08,2025-03-08 17:30:00,17:30,Brentford,Aston Villa,0.0,1.0,A,0.8,1.3,-0.5,0–1,fb9126ab
+2425,2025-03-08 Wolves-Everton,28,Sat,2025-03-08,2025-03-08 20:00:00,20:00,Wolves,Everton,1.0,1.0,D,0.8,1.2,-0.4,1–1,2ac7408b
+2425,2025-03-09 Chelsea-Leicester City,28,Sun,2025-03-09,2025-03-09 14:00:00,14:00,Chelsea,Leicester City,1.0,0.0,H,1.7,0.1,1.6,1–0,236640be
+2425,2025-03-09 Tottenham-Bournemouth,28,Sun,2025-03-09,2025-03-09 14:00:00,14:00,Tottenham,Bournemouth,2.0,2.0,D,1.5,2.2,-0.7,2–2,81575514
+2425,2025-03-09 Manchester Utd-Arsenal,28,Sun,2025-03-09,2025-03-09 16:30:00,16:30,Manchester Utd,Arsenal,1.0,1.0,D,1.5,1.6,-0.1,1–1,8efec987
+2425,2025-03-10 West Ham-Newcastle Utd,28,Mon,2025-03-10,2025-03-10 20:00:00,20:00,West Ham,Newcastle Utd,0.0,1.0,A,0.7,1.4,-0.7,0–1,61ad9d6a
+2425,2025-03-15 Ipswich Town-Nott'ham Forest,29,Sat,2025-03-15,2025-03-15 15:00:00,15:00,Ipswich Town,Nott'ham Forest,2.0,4.0,A,0.4,1.5,-1.1,2–4,a44e04e9
+2425,2025-03-15 Southampton-Wolves,29,Sat,2025-03-15,2025-03-15 15:00:00,15:00,Southampton,Wolves,1.0,2.0,A,1.3,0.4,0.9,1–2,eea61e7f
+2425,2025-03-15 Manchester City-Brighton,29,Sat,2025-03-15,2025-03-15 15:00:00,15:00,Manchester City,Brighton,2.0,2.0,D,1.7,2.0,-0.3,2–2,83fc3d29
+2425,2025-03-15 Everton-West Ham,29,Sat,2025-03-15,2025-03-15 15:00:00,15:00,Everton,West Ham,1.0,1.0,D,1.0,0.8,0.2,1–1,d4bd829f
+2425,2025-03-15 Bournemouth-Brentford,29,Sat,2025-03-15,2025-03-15 17:30:00,17:30,Bournemouth,Brentford,1.0,2.0,A,1.6,0.8,0.8,1–2,f3480c01
+2425,2025-03-16 Arsenal-Chelsea,29,Sun,2025-03-16,2025-03-16 13:30:00,13:30,Arsenal,Chelsea,1.0,0.0,H,0.7,0.4,0.3,1–0,22de525d
+2425,2025-03-16 Fulham-Tottenham,29,Sun,2025-03-16,2025-03-16 13:30:00,13:30,Fulham,Tottenham,2.0,0.0,H,1.0,0.9,0.1,2–0,61428001
+2425,2025-03-16 Leicester City-Manchester Utd,29,Sun,2025-03-16,2025-03-16 19:00:00,19:00,Leicester City,Manchester Utd,0.0,3.0,A,1.0,0.9,0.1,0–3,7bab156e
+2425,2025-04-01 Arsenal-Fulham,30,Tue,2025-04-01,2025-04-01 19:45:00,19:45,Arsenal,Fulham,2.0,1.0,H,2.2,1.0,1.2,2–1,777d595c
+2425,2025-04-01 Wolves-West Ham,30,Tue,2025-04-01,2025-04-01 19:45:00,19:45,Wolves,West Ham,1.0,0.0,H,1.2,1.3,-0.1,1–0,6e6e9d8b
+2425,2025-04-01 Nott'ham Forest-Manchester Utd,30,Tue,2025-04-01,2025-04-01 20:00:00,20:00,Nott'ham Forest,Manchester Utd,1.0,0.0,H,0.5,1.6,-1.1,1–0,9f8a856e
+2425,2025-04-02 Newcastle Utd-Brentford,30,Wed,2025-04-02,2025-04-02 19:45:00,19:45,Newcastle Utd,Brentford,2.0,1.0,H,1.3,1.5,-0.2,2–1,e202c3b7
+2425,2025-04-02 Manchester City-Leicester City,30,Wed,2025-04-02,2025-04-02 19:45:00,19:45,Manchester City,Leicester City,2.0,0.0,H,2.2,0.1,2.1,2–0,464a9c6c
+2425,2025-04-02 Southampton-Crystal Palace,30,Wed,2025-04-02,2025-04-02 19:45:00,19:45,Southampton,Crystal Palace,1.0,1.0,D,0.7,0.7,0.0,1–1,1c75bcda
+2425,2025-04-02 Brighton-Aston Villa,30,Wed,2025-04-02,2025-04-02 19:45:00,19:45,Brighton,Aston Villa,0.0,3.0,A,0.9,1.2,-0.3,0–3,158e64b3
+2425,2025-04-02 Bournemouth-Ipswich Town,30,Wed,2025-04-02,2025-04-02 19:45:00,19:45,Bournemouth,Ipswich Town,1.0,2.0,A,1.8,1.2,0.6,1–2,19c54be2
+2425,2025-04-02 Liverpool-Everton,30,Wed,2025-04-02,2025-04-02 20:00:00,20:00,Liverpool,Everton,1.0,0.0,H,1.5,0.9,0.6,1–0,7e2a8ebe
+2425,2025-04-03 Chelsea-Tottenham,30,Thu,2025-04-03,2025-04-03 20:00:00,20:00,Chelsea,Tottenham,1.0,0.0,H,1.0,0.9,0.1,1–0,33e26065
+2425,2025-04-05 Everton-Arsenal,31,Sat,2025-04-05,2025-04-05 12:30:00,12:30,Everton,Arsenal,1.0,1.0,D,1.1,1.8,-0.7,1–1,8a72e3dc
+2425,2025-04-05 West Ham-Bournemouth,31,Sat,2025-04-05,2025-04-05 15:00:00,15:00,West Ham,Bournemouth,2.0,2.0,D,0.7,2.1,-1.4,2–2,3812dc28
+2425,2025-04-05 Crystal Palace-Brighton,31,Sat,2025-04-05,2025-04-05 15:00:00,15:00,Crystal Palace,Brighton,2.0,1.0,H,0.6,1.0,-0.4,2–1,e9cb51b4
+2425,2025-04-05 Ipswich Town-Wolves,31,Sat,2025-04-05,2025-04-05 15:00:00,15:00,Ipswich Town,Wolves,1.0,2.0,A,0.8,2.6,-1.8,1–2,b6f200da
+2425,2025-04-05 Aston Villa-Nott'ham Forest,31,Sat,2025-04-05,2025-04-05 17:30:00,17:30,Aston Villa,Nott'ham Forest,2.0,1.0,H,3.0,1.5,1.5,2–1,7b024699
+2425,2025-04-06 Brentford-Chelsea,31,Sun,2025-04-06,2025-04-06 14:00:00,14:00,Brentford,Chelsea,0.0,0.0,D,1.1,1.2,-0.1,0–0,5984e216
+2425,2025-04-06 Fulham-Liverpool,31,Sun,2025-04-06,2025-04-06 14:00:00,14:00,Fulham,Liverpool,3.0,2.0,H,0.7,1.5,-0.8,3–2,b34400d3
+2425,2025-04-06 Tottenham-Southampton,31,Sun,2025-04-06,2025-04-06 14:00:00,14:00,Tottenham,Southampton,3.0,1.0,H,2.1,1.0,1.1,3–1,f671e515
+2425,2025-04-06 Manchester Utd-Manchester City,31,Sun,2025-04-06,2025-04-06 16:30:00,16:30,Manchester Utd,Manchester City,0.0,0.0,D,0.9,0.5,0.4,0–0,53e359bb
+2425,2025-04-07 Leicester City-Newcastle Utd,31,Mon,2025-04-07,2025-04-07 20:00:00,20:00,Leicester City,Newcastle Utd,0.0,3.0,A,0.5,3.2,-2.7,0–3,d8efb6cc
+2425,2025-04-12 Manchester City-Crystal Palace,32,Sat,2025-04-12,2025-04-12 12:30:00,12:30,Manchester City,Crystal Palace,5.0,2.0,H,3.7,1.8,1.9,5–2,7be33a60
+2425,2025-04-12 Nott'ham Forest-Everton,32,Sat,2025-04-12,2025-04-12 15:00:00,15:00,Nott'ham Forest,Everton,0.0,1.0,A,0.5,1.4,-0.9,0–1,83138c75
+2425,2025-04-12 Southampton-Aston Villa,32,Sat,2025-04-12,2025-04-12 15:00:00,15:00,Southampton,Aston Villa,0.0,3.0,A,0.3,3.0,-2.7,0–3,eb58af0b
+2425,2025-04-12 Brighton-Leicester City,32,Sat,2025-04-12,2025-04-12 15:00:00,15:00,Brighton,Leicester City,2.0,2.0,D,3.8,1.5,2.3,2–2,6c4e0e71
+2425,2025-04-12 Arsenal-Brentford,32,Sat,2025-04-12,2025-04-12 17:30:00,17:30,Arsenal,Brentford,1.0,1.0,D,1.0,0.2,0.8,1–1,471d2141
+2425,2025-04-13 Wolves-Tottenham,32,Sun,2025-04-13,2025-04-13 14:00:00,14:00,Wolves,Tottenham,4.0,2.0,H,2.4,2.0,0.4,4–2,5a44bda9
+2425,2025-04-13 Chelsea-Ipswich Town,32,Sun,2025-04-13,2025-04-13 14:00:00,14:00,Chelsea,Ipswich Town,2.0,2.0,D,2.2,1.1,1.1,2–2,a45626b5
+2425,2025-04-13 Liverpool-West Ham,32,Sun,2025-04-13,2025-04-13 14:00:00,14:00,Liverpool,West Ham,2.0,1.0,H,1.8,1.4,0.4,2–1,4975981b
+2425,2025-04-13 Newcastle Utd-Manchester Utd,32,Sun,2025-04-13,2025-04-13 16:30:00,16:30,Newcastle Utd,Manchester Utd,4.0,1.0,H,2.2,0.7,1.5,4–1,4254acea
+2425,2025-04-14 Bournemouth-Fulham,32,Mon,2025-04-14,2025-04-14 20:00:00,20:00,Bournemouth,Fulham,1.0,0.0,H,1.4,1.0,0.4,1–0,12ecaa9f
+2425,2025-04-16 Newcastle Utd-Crystal Palace,29,Wed,2025-04-16,2025-04-16 19:30:00,19:30,Newcastle Utd,Crystal Palace,5.0,0.0,H,1.5,2.0,-0.5,5–0,6e87f6cf
+2425,2025-04-19 Brentford-Brighton,33,Sat,2025-04-19,2025-04-19 15:00:00,15:00,Brentford,Brighton,4.0,2.0,H,2.1,1.4,0.7,4–2,36afccb6
+2425,2025-04-19 Crystal Palace-Bournemouth,33,Sat,2025-04-19,2025-04-19 15:00:00,15:00,Crystal Palace,Bournemouth,0.0,0.0,D,0.4,0.7,-0.3,0–0,9d095ebf
+2425,2025-04-19 Everton-Manchester City,33,Sat,2025-04-19,2025-04-19 15:00:00,15:00,Everton,Manchester City,0.0,2.0,A,0.9,2.0,-1.1,0–2,a95e25da
+2425,2025-04-19 West Ham-Southampton,33,Sat,2025-04-19,2025-04-19 15:00:00,15:00,West Ham,Southampton,1.0,1.0,D,0.9,0.6,0.3,1–1,8d613b28
+2425,2025-04-19 Aston Villa-Newcastle Utd,33,Sat,2025-04-19,2025-04-19 17:30:00,17:30,Aston Villa,Newcastle Utd,4.0,1.0,H,2.2,1.0,1.2,4–1,45a3960e
+2425,2025-04-20 Manchester Utd-Wolves,33,Sun,2025-04-20,2025-04-20 14:00:00,14:00,Manchester Utd,Wolves,0.0,1.0,A,1.3,0.2,1.1,0–1,e50fd749
+2425,2025-04-20 Fulham-Chelsea,33,Sun,2025-04-20,2025-04-20 14:00:00,14:00,Fulham,Chelsea,1.0,2.0,A,0.3,0.9,-0.6,1–2,aaac9748
+2425,2025-04-20 Ipswich Town-Arsenal,33,Sun,2025-04-20,2025-04-20 14:00:00,14:00,Ipswich Town,Arsenal,0.0,4.0,A,0.2,2.4,-2.2,0–4,2b599f1a
+2425,2025-04-20 Leicester City-Liverpool,33,Sun,2025-04-20,2025-04-20 16:30:00,16:30,Leicester City,Liverpool,0.0,1.0,A,0.3,2.5,-2.2,0–1,0a2030a0
+2425,2025-04-21 Tottenham-Nott'ham Forest,33,Mon,2025-04-21,2025-04-21 20:00:00,20:00,Tottenham,Nott'ham Forest,1.0,2.0,A,2.1,0.5,1.6,1–2,708743bf
+2425,2025-04-22 Manchester City-Aston Villa,34,Tue,2025-04-22,2025-04-22 20:00:00,20:00,Manchester City,Aston Villa,2.0,1.0,H,1.3,1.8,-0.5,2–1,3de68b91
+2425,2025-04-23 Arsenal-Crystal Palace,34,Wed,2025-04-23,2025-04-23 20:00:00,20:00,Arsenal,Crystal Palace,2.0,2.0,D,1.2,1.7,-0.5,2–2,67651145
+2425,2025-04-26 Chelsea-Everton,34,Sat,2025-04-26,2025-04-26 12:30:00,12:30,Chelsea,Everton,1.0,0.0,H,0.8,0.4,0.4,1–0,06c5f0ab
+2425,2025-04-26 Brighton-West Ham,34,Sat,2025-04-26,2025-04-26 15:00:00,15:00,Brighton,West Ham,3.0,2.0,H,1.3,1.3,0.0,3–2,e1669507
+2425,2025-04-26 Newcastle Utd-Ipswich Town,34,Sat,2025-04-26,2025-04-26 15:00:00,15:00,Newcastle Utd,Ipswich Town,3.0,0.0,H,2.4,0.1,2.3,3–0,3402b61b
+2425,2025-04-26 Southampton-Fulham,34,Sat,2025-04-26,2025-04-26 15:00:00,15:00,Southampton,Fulham,1.0,2.0,A,0.6,2.4,-1.8,1–2,9c6532bc
+2425,2025-04-26 Wolves-Leicester City,34,Sat,2025-04-26,2025-04-26 15:00:00,15:00,Wolves,Leicester City,3.0,0.0,H,2.0,1.1,0.9,3–0,1ced4069
+2425,2025-04-27 Bournemouth-Manchester Utd,34,Sun,2025-04-27,2025-04-27 14:00:00,14:00,Bournemouth,Manchester Utd,1.0,1.0,D,0.5,2.3,-1.8,1–1,81b6c6b4
+2425,2025-04-27 Liverpool-Tottenham,34,Sun,2025-04-27,2025-04-27 16:30:00,16:30,Liverpool,Tottenham,5.0,1.0,H,2.2,0.5,1.7,5–1,64bc833f
+2425,2025-05-01 Nott'ham Forest-Brentford,34,Thu,2025-05-01,2025-05-01 19:30:00,19:30,Nott'ham Forest,Brentford,0.0,2.0,A,0.9,1.3,-0.4,0–2,a896a308
+2425,2025-05-02 Manchester City-Wolves,35,Fri,2025-05-02,2025-05-02 20:00:00,20:00,Manchester City,Wolves,1.0,0.0,H,0.7,0.4,0.3,1–0,6a433468
+2425,2025-05-03 Aston Villa-Fulham,35,Sat,2025-05-03,2025-05-03 12:30:00,12:30,Aston Villa,Fulham,1.0,0.0,H,1.0,0.9,0.1,1–0,d8e391ab
+2425,2025-05-03 Leicester City-Southampton,35,Sat,2025-05-03,2025-05-03 15:00:00,15:00,Leicester City,Southampton,2.0,0.0,H,1.4,0.5,0.9,2–0,e89fe486
+2425,2025-05-03 Everton-Ipswich Town,35,Sat,2025-05-03,2025-05-03 15:00:00,15:00,Everton,Ipswich Town,2.0,2.0,D,0.6,0.8,-0.2,2–2,b93c98b0
+2425,2025-05-03 Arsenal-Bournemouth,35,Sat,2025-05-03,2025-05-03 17:30:00,17:30,Arsenal,Bournemouth,1.0,2.0,A,1.4,0.9,0.5,1–2,ad3827f3
+2425,2025-05-04 Brentford-Manchester Utd,35,Sun,2025-05-04,2025-05-04 14:00:00,14:00,Brentford,Manchester Utd,4.0,3.0,H,2.8,1.5,1.3,4–3,29dbd7d1
+2425,2025-05-04 Brighton-Newcastle Utd,35,Sun,2025-05-04,2025-05-04 14:00:00,14:00,Brighton,Newcastle Utd,1.0,1.0,D,0.7,1.7,-1.0,1–1,e09b4b94
+2425,2025-05-04 West Ham-Tottenham,35,Sun,2025-05-04,2025-05-04 14:00:00,14:00,West Ham,Tottenham,1.0,1.0,D,0.8,0.8,0.0,1–1,70dcad6e
+2425,2025-05-04 Chelsea-Liverpool,35,Sun,2025-05-04,2025-05-04 16:30:00,16:30,Chelsea,Liverpool,3.0,1.0,H,3.1,1.0,2.1,3–1,157740ee
+2425,2025-05-05 Crystal Palace-Nott'ham Forest,35,Mon,2025-05-05,2025-05-05 20:00:00,20:00,Crystal Palace,Nott'ham Forest,1.0,1.0,D,2.3,0.7,1.6,1–1,89cb2963
+2425,2025-05-10 Fulham-Everton,36,Sat,2025-05-10,2025-05-10 15:00:00,15:00,Fulham,Everton,1.0,3.0,A,0.8,1.1,-0.3,1–3,a637fb4e
+2425,2025-05-10 Ipswich Town-Brentford,36,Sat,2025-05-10,2025-05-10 15:00:00,15:00,Ipswich Town,Brentford,0.0,1.0,A,0.9,1.4,-0.5,0–1,ea2685e0
+2425,2025-05-10 Southampton-Manchester City,36,Sat,2025-05-10,2025-05-10 15:00:00,15:00,Southampton,Manchester City,0.0,0.0,D,0.1,1.7,-1.6,0–0,35a46606
+2425,2025-05-10 Wolves-Brighton,36,Sat,2025-05-10,2025-05-10 15:00:00,15:00,Wolves,Brighton,0.0,2.0,A,0.9,1.6,-0.7,0–2,f1bf04cb
+2425,2025-05-10 Bournemouth-Aston Villa,36,Sat,2025-05-10,2025-05-10 17:30:00,17:30,Bournemouth,Aston Villa,0.0,1.0,A,0.8,1.0,-0.2,0–1,dd48659a
+2425,2025-05-11 Newcastle Utd-Chelsea,36,Sun,2025-05-11,2025-05-11 12:00:00,12:00,Newcastle Utd,Chelsea,2.0,0.0,H,1.6,0.7,0.9,2–0,b409de42
+2425,2025-05-11 Nott'ham Forest-Leicester City,36,Sun,2025-05-11,2025-05-11 14:15:00,14:15,Nott'ham Forest,Leicester City,2.0,2.0,D,1.3,1.1,0.2,2–2,c3e242fc
+2425,2025-05-11 Tottenham-Crystal Palace,36,Sun,2025-05-11,2025-05-11 14:15:00,14:15,Tottenham,Crystal Palace,0.0,2.0,A,0.7,3.3,-2.6,0–2,a442e11f
+2425,2025-05-11 Manchester Utd-West Ham,36,Sun,2025-05-11,2025-05-11 14:15:00,14:15,Manchester Utd,West Ham,0.0,2.0,A,2.1,1.7,0.4,0–2,c4548397
+2425,2025-05-11 Liverpool-Arsenal,36,Sun,2025-05-11,2025-05-11 16:30:00,16:30,Liverpool,Arsenal,2.0,2.0,D,2.4,2.6,-0.2,2–2,0dc9bdd9
+2425,2025-05-16 Aston Villa-Tottenham,37,Fri,2025-05-16,2025-05-16 19:30:00,19:30,Aston Villa,Tottenham,2.0,0.0,H,1.4,0.5,0.9,2–0,b2651680
+2425,2025-05-16 Chelsea-Manchester Utd,37,Fri,2025-05-16,2025-05-16 20:15:00,20:15,Chelsea,Manchester Utd,1.0,0.0,H,0.8,0.3,0.5,1–0,c95dd208
+2425,2025-05-18 Everton-Southampton,37,Sun,2025-05-18,2025-05-18 12:00:00,12:00,Everton,Southampton,2.0,0.0,H,2.7,1.2,1.5,2–0,9e338dfb
+2425,2025-05-18 West Ham-Nott'ham Forest,37,Sun,2025-05-18,2025-05-18 14:15:00,14:15,West Ham,Nott'ham Forest,1.0,2.0,A,1.1,1.9,-0.8,1–2,79180ca6
+2425,2025-05-18 Leicester City-Ipswich Town,37,Sun,2025-05-18,2025-05-18 15:00:00,15:00,Leicester City,Ipswich Town,2.0,0.0,H,0.8,1.4,-0.6,2–0,20b5a00b
+2425,2025-05-18 Brentford-Fulham,37,Sun,2025-05-18,2025-05-18 15:00:00,15:00,Brentford,Fulham,2.0,3.0,A,2.5,1.0,1.5,2–3,064e6a34
+2425,2025-05-18 Arsenal-Newcastle Utd,37,Sun,2025-05-18,2025-05-18 16:30:00,16:30,Arsenal,Newcastle Utd,1.0,0.0,H,0.6,1.5,-0.9,1–0,0a51acae
+2425,2025-05-19 Brighton-Liverpool,37,Mon,2025-05-19,2025-05-19 20:00:00,20:00,Brighton,Liverpool,3.0,2.0,H,2.2,2.2,0.0,3–2,1f3db37a
+2425,2025-05-20 Crystal Palace-Wolves,37,Tue,2025-05-20,2025-05-20 20:00:00,20:00,Crystal Palace,Wolves,4.0,2.0,H,1.7,1.4,0.3,4–2,f85454d3
+2425,2025-05-20 Manchester City-Bournemouth,37,Tue,2025-05-20,2025-05-20 20:00:00,20:00,Manchester City,Bournemouth,3.0,1.0,H,1.5,1.1,0.4,3–1,e5e516e9
+2425,2025-05-25 Manchester Utd-Aston Villa,38,Sun,2025-05-25,2025-05-25 16:00:00,16:00,Manchester Utd,Aston Villa,2.0,0.0,H,2.9,0.4,2.5,2–0,7ea43929
+2425,2025-05-25 Bournemouth-Leicester City,38,Sun,2025-05-25,2025-05-25 16:00:00,16:00,Bournemouth,Leicester City,2.0,0.0,H,1.6,0.3,1.3,2–0,1ff370e8
+2425,2025-05-25 Fulham-Manchester City,38,Sun,2025-05-25,2025-05-25 16:00:00,16:00,Fulham,Manchester City,0.0,2.0,A,1.3,3.0,-1.7,0–2,3d22336e
+2425,2025-05-25 Ipswich Town-West Ham,38,Sun,2025-05-25,2025-05-25 16:00:00,16:00,Ipswich Town,West Ham,1.0,3.0,A,0.7,1.1,-0.4,1–3,15559cff
+2425,2025-05-25 Liverpool-Crystal Palace,38,Sun,2025-05-25,2025-05-25 16:00:00,16:00,Liverpool,Crystal Palace,1.0,1.0,D,2.1,1.8,0.3,1–1,0958eb7a
+2425,2025-05-25 Southampton-Arsenal,38,Sun,2025-05-25,2025-05-25 16:00:00,16:00,Southampton,Arsenal,1.0,2.0,A,0.6,2.3,-1.7,1–2,01d155b4
+2425,2025-05-25 Tottenham-Brighton,38,Sun,2025-05-25,2025-05-25 16:00:00,16:00,Tottenham,Brighton,1.0,4.0,A,2.0,2.2,-0.2,1–4,e4bb1c35
+2425,2025-05-25 Wolves-Brentford,38,Sun,2025-05-25,2025-05-25 16:00:00,16:00,Wolves,Brentford,1.0,1.0,D,1.0,1.4,-0.4,1–1,812ef8ad
+2425,2025-05-25 Nott'ham Forest-Chelsea,38,Sun,2025-05-25,2025-05-25 16:00:00,16:00,Nott'ham Forest,Chelsea,0.0,1.0,A,1.2,1.1,0.1,0–1,464cbad6
+2425,2025-05-25 Newcastle Utd-Everton,38,Sun,2025-05-25,2025-05-25 16:00:00,16:00,Newcastle Utd,Everton,0.0,1.0,A,1.2,1.2,0.0,0–1,36844e73
+2526,2025-08-15 Liverpool-Bournemouth,1,Fri,2025-08-15,2025-08-15 20:00:00,20:00,Liverpool,Bournemouth,4.0,2.0,H,2.2,1.7,0.5,4–2,a071faa8
+2526,2025-08-16 Aston Villa-Newcastle Utd,1,Sat,2025-08-16,2025-08-16 12:30:00,12:30,Aston Villa,Newcastle Utd,0.0,0.0,D,0.2,1.4,-1.2,0–0,bbdf4739
+2526,2025-08-16 Brighton-Fulham,1,Sat,2025-08-16,2025-08-16 15:00:00,15:00,Brighton,Fulham,1.0,1.0,D,1.5,0.7,0.8,1–1,57c49bae
+2526,2025-08-16 Sunderland-West Ham,1,Sat,2025-08-16,2025-08-16 15:00:00,15:00,Sunderland,West Ham,3.0,0.0,H,0.7,0.6,0.1,3–0,e1058522
+2526,2025-08-16 Tottenham-Burnley,1,Sat,2025-08-16,2025-08-16 15:00:00,15:00,Tottenham,Burnley,3.0,0.0,H,2.3,0.9,1.4,3–0,d41bb8b3
+2526,2025-08-16 Wolves-Manchester City,1,Sat,2025-08-16,2025-08-16 17:30:00,17:30,Wolves,Manchester City,0.0,4.0,A,0.6,2.4,-1.8,0–4,8613020d
+2526,2025-08-17 Nott'ham Forest-Brentford,1,Sun,2025-08-17,2025-08-17 14:00:00,14:00,Nott'ham Forest,Brentford,3.0,1.0,H,1.8,1.4,0.4,3–1,855f8b5e
+2526,2025-08-17 Chelsea-Crystal Palace,1,Sun,2025-08-17,2025-08-17 14:00:00,14:00,Chelsea,Crystal Palace,0.0,0.0,D,1.6,0.6,1.0,0–0,2185fc64
+2526,2025-08-17 Manchester Utd-Arsenal,1,Sun,2025-08-17,2025-08-17 16:30:00,16:30,Manchester Utd,Arsenal,0.0,1.0,A,1.5,1.3,0.2,0–1,643d26fd
+2526,2025-08-18 Leeds United-Everton,1,Mon,2025-08-18,2025-08-18 20:00:00,20:00,Leeds United,Everton,1.0,0.0,H,2.0,0.8,1.2,1–0,0701e218
+2526,2025-08-22 West Ham-Chelsea,2,Fri,2025-08-22,2025-08-22 20:00:00,20:00,West Ham,Chelsea,1.0,5.0,A,0.7,2.7,-2.0,1–5,57b35843
+2526,2025-08-23 Manchester City-Tottenham,2,Sat,2025-08-23,2025-08-23 12:30:00,12:30,Manchester City,Tottenham,0.0,2.0,A,1.6,1.1,0.5,0–2,f7e2c9c7
+2526,2025-08-23 Bournemouth-Wolves,2,Sat,2025-08-23,2025-08-23 15:00:00,15:00,Bournemouth,Wolves,1.0,0.0,H,1.3,0.5,0.8,1–0,a515fb3a
+2526,2025-08-23 Brentford-Aston Villa,2,Sat,2025-08-23,2025-08-23 15:00:00,15:00,Brentford,Aston Villa,1.0,0.0,H,1.2,1.2,0.0,1–0,860c7af2
+2526,2025-08-23 Burnley-Sunderland,2,Sat,2025-08-23,2025-08-23 15:00:00,15:00,Burnley,Sunderland,2.0,0.0,H,1.0,0.8,0.2,2–0,4e287736
+2526,2025-08-23 Arsenal-Leeds United,2,Sat,2025-08-23,2025-08-23 17:30:00,17:30,Arsenal,Leeds United,5.0,0.0,H,2.7,0.2,2.5,5–0,e8724659
+2526,2025-08-24 Crystal Palace-Nott'ham Forest,2,Sun,2025-08-24,2025-08-24 14:00:00,14:00,Crystal Palace,Nott'ham Forest,1.0,1.0,D,1.1,0.9,0.2,1–1,a3984be1
+2526,2025-08-24 Everton-Brighton,2,Sun,2025-08-24,2025-08-24 14:00:00,14:00,Everton,Brighton,2.0,0.0,H,1.6,2.4,-0.8,2–0,0bad74e2
+2526,2025-08-24 Fulham-Manchester Utd,2,Sun,2025-08-24,2025-08-24 16:30:00,16:30,Fulham,Manchester Utd,1.0,1.0,D,1.7,1.6,0.1,1–1,fc45a8b2
+2526,2025-08-25 Newcastle Utd-Liverpool,2,Mon,2025-08-25,2025-08-25 20:00:00,20:00,Newcastle Utd,Liverpool,2.0,3.0,A,1.0,0.7,0.3,2–3,2c75d21a
+2526,2025-08-30 Chelsea-Fulham,3,Sat,2025-08-30,2025-08-30 12:30:00,12:30,Chelsea,Fulham,2.0,0.0,H,2.1,0.9,1.2,2–0,2dbd7fbd
+2526,2025-08-30 Manchester Utd-Burnley,3,Sat,2025-08-30,2025-08-30 15:00:00,15:00,Manchester Utd,Burnley,3.0,2.0,H,3.6,1.2,2.4,3–2,0050df89
+2526,2025-08-30 Sunderland-Brentford,3,Sat,2025-08-30,2025-08-30 15:00:00,15:00,Sunderland,Brentford,2.0,1.0,H,1.5,1.2,0.3,2–1,f03152d1
+2526,2025-08-30 Tottenham-Bournemouth,3,Sat,2025-08-30,2025-08-30 15:00:00,15:00,Tottenham,Bournemouth,0.0,1.0,A,0.2,1.5,-1.3,0–1,0e30cf4b
+2526,2025-08-30 Wolves-Everton,3,Sat,2025-08-30,2025-08-30 15:00:00,15:00,Wolves,Everton,2.0,3.0,A,1.1,1.9,-0.8,2–3,3c399f5e
+2526,2025-08-30 Leeds United-Newcastle Utd,3,Sat,2025-08-30,2025-08-30 17:30:00,17:30,Leeds United,Newcastle Utd,0.0,0.0,D,0.7,0.5,0.2,0–0,bc110e0b
+2526,2025-08-31 Brighton-Manchester City,3,Sun,2025-08-31,2025-08-31 14:00:00,14:00,Brighton,Manchester City,2.0,1.0,H,2.2,1.8,0.4,2–1,810d81e7
+2526,2025-08-31 Nott'ham Forest-West Ham,3,Sun,2025-08-31,2025-08-31 14:00:00,14:00,Nott'ham Forest,West Ham,0.0,3.0,A,0.7,2.4,-1.7,0–3,299beb27
+2526,2025-08-31 Liverpool-Arsenal,3,Sun,2025-08-31,2025-08-31 16:30:00,16:30,Liverpool,Arsenal,1.0,0.0,H,0.5,0.5,0.0,1–0,b0005978
+2526,2025-08-31 Aston Villa-Crystal Palace,3,Sun,2025-08-31,2025-08-31 19:00:00,19:00,Aston Villa,Crystal Palace,0.0,3.0,A,1.1,2.6,-1.5,0–3,cd51ed93
+2526,2025-09-13 Arsenal-Nott'ham Forest,4,Sat,2025-09-13,2025-09-13 12:30:00,12:30,Arsenal,Nott'ham Forest,3.0,0.0,H,1.8,0.2,1.6,3–0,4fe3e679
+2526,2025-09-13 Bournemouth-Brighton,4,Sat,2025-09-13,2025-09-13 15:00:00,15:00,Bournemouth,Brighton,2.0,1.0,H,1.4,0.6,0.8,2–1,8398bbef
+2526,2025-09-13 Newcastle Utd-Wolves,4,Sat,2025-09-13,2025-09-13 15:00:00,15:00,Newcastle Utd,Wolves,1.0,0.0,H,1.5,0.5,1.0,1–0,55fbbbe6
+2526,2025-09-13 Crystal Palace-Sunderland,4,Sat,2025-09-13,2025-09-13 15:00:00,15:00,Crystal Palace,Sunderland,0.0,0.0,D,1.8,0.4,1.4,0–0,e3cade07
+2526,2025-09-13 Everton-Aston Villa,4,Sat,2025-09-13,2025-09-13 15:00:00,15:00,Everton,Aston Villa,0.0,0.0,D,2.0,0.4,1.6,0–0,a624dc89
+2526,2025-09-13 Fulham-Leeds United,4,Sat,2025-09-13,2025-09-13 15:00:00,15:00,Fulham,Leeds United,1.0,0.0,H,0.9,0.8,0.1,1–0,ab8543fb
+2526,2025-09-13 West Ham-Tottenham,4,Sat,2025-09-13,2025-09-13 17:30:00,17:30,West Ham,Tottenham,0.0,3.0,A,0.6,1.3,-0.7,0–3,86c7261a
+2526,2025-09-13 Brentford-Chelsea,4,Sat,2025-09-13,2025-09-13 20:00:00,20:00,Brentford,Chelsea,2.0,2.0,D,1.4,1.3,0.1,2–2,d8104c65
+2526,2025-09-14 Burnley-Liverpool,4,Sun,2025-09-14,2025-09-14 14:00:00,14:00,Burnley,Liverpool,0.0,1.0,A,0.1,2.6,-2.5,0–1,fed27aaa
+2526,2025-09-14 Manchester City-Manchester Utd,4,Sun,2025-09-14,2025-09-14 16:30:00,16:30,Manchester City,Manchester Utd,3.0,0.0,H,2.7,1.2,1.5,3–0,f2b1061a
+2526,2025-09-20 Liverpool-Everton,5,Sat,2025-09-20,2025-09-20 12:30:00,12:30,Liverpool,Everton,2.0,1.0,H,0.9,0.7,0.2,2–1,5da72d0e
+2526,2025-09-20 Brighton-Tottenham,5,Sat,2025-09-20,2025-09-20 15:00:00,15:00,Brighton,Tottenham,2.0,2.0,D,1.3,1.2,0.1,2–2,fa03feeb
+2526,2025-09-20 Burnley-Nott'ham Forest,5,Sat,2025-09-20,2025-09-20 15:00:00,15:00,Burnley,Nott'ham Forest,1.0,1.0,D,0.9,1.1,-0.2,1–1,e523c1cd
+2526,2025-09-20 West Ham-Crystal Palace,5,Sat,2025-09-20,2025-09-20 15:00:00,15:00,West Ham,Crystal Palace,1.0,2.0,A,0.6,2.1,-1.5,1–2,15b707b3
+2526,2025-09-20 Wolves-Leeds United,5,Sat,2025-09-20,2025-09-20 15:00:00,15:00,Wolves,Leeds United,1.0,3.0,A,1.8,0.5,1.3,1–3,45650a33
+2526,2025-09-20 Manchester Utd-Chelsea,5,Sat,2025-09-20,2025-09-20 17:30:00,17:30,Manchester Utd,Chelsea,2.0,1.0,H,1.8,0.4,1.4,2–1,a562da13
+2526,2025-09-20 Fulham-Brentford,5,Sat,2025-09-20,2025-09-20 20:00:00,20:00,Fulham,Brentford,3.0,1.0,H,1.0,0.6,0.4,3–1,295b388b
+2526,2025-09-21 Bournemouth-Newcastle Utd,5,Sun,2025-09-21,2025-09-21 14:00:00,14:00,Bournemouth,Newcastle Utd,0.0,0.0,D,0.5,0.2,0.3,0–0,f55b1b65
+2526,2025-09-21 Sunderland-Aston Villa,5,Sun,2025-09-21,2025-09-21 14:00:00,14:00,Sunderland,Aston Villa,1.0,1.0,D,1.0,0.8,0.2,1–1,4e615d10
+2526,2025-09-21 Arsenal-Manchester City,5,Sun,2025-09-21,2025-09-21 16:30:00,16:30,Arsenal,Manchester City,1.0,1.0,D,0.9,0.9,0.0,1–1,2045939c
+2526,2025-09-27 Brentford-Manchester Utd,6,Sat,2025-09-27,2025-09-27 12:30:00,12:30,Brentford,Manchester Utd,3.0,1.0,H,1.9,2.1,-0.2,3–1,f96a49ea
+2526,2025-09-27 Crystal Palace-Liverpool,6,Sat,2025-09-27,2025-09-27 15:00:00,15:00,Crystal Palace,Liverpool,2.0,1.0,H,2.9,2.1,0.8,2–1,8a5edb7f
+2526,2025-09-27 Chelsea-Brighton,6,Sat,2025-09-27,2025-09-27 15:00:00,15:00,Chelsea,Brighton,1.0,3.0,A,1.8,2.3,-0.5,1–3,b3a3df9a
+2526,2025-09-27 Leeds United-Bournemouth,6,Sat,2025-09-27,2025-09-27 15:00:00,15:00,Leeds United,Bournemouth,2.0,2.0,D,1.8,0.7,1.1,2–2,d2fc69e6
+2526,2025-09-27 Manchester City-Burnley,6,Sat,2025-09-27,2025-09-27 15:00:00,15:00,Manchester City,Burnley,5.0,1.0,H,2.0,0.4,1.6,5–1,53db8cb5
+2526,2025-09-27 Nott'ham Forest-Sunderland,6,Sat,2025-09-27,2025-09-27 17:30:00,17:30,Nott'ham Forest,Sunderland,0.0,1.0,A,1.6,1.6,0.0,0–1,78970349
+2526,2025-09-27 Tottenham-Wolves,6,Sat,2025-09-27,2025-09-27 20:00:00,20:00,Tottenham,Wolves,1.0,1.0,D,0.8,1.1,-0.3,1–1,116cff7d
+2526,2025-09-28 Aston Villa-Fulham,6,Sun,2025-09-28,2025-09-28 14:00:00,14:00,Aston Villa,Fulham,3.0,1.0,H,1.1,1.1,0.0,3–1,7345f259
+2526,2025-09-28 Newcastle Utd-Arsenal,6,Sun,2025-09-28,2025-09-28 16:30:00,16:30,Newcastle Utd,Arsenal,1.0,2.0,A,0.6,2.0,-1.4,1–2,e851cb5c
+2526,2025-09-29 Everton-West Ham,6,Mon,2025-09-29,2025-09-29 20:00:00,20:00,Everton,West Ham,1.0,1.0,D,0.7,1.2,-0.5,1–1,1163f46d
+2526,2025-10-03 Bournemouth-Fulham,7,Fri,2025-10-03,2025-10-03 20:00:00,20:00,Bournemouth,Fulham,3.0,1.0,H,1.2,0.9,0.3,3–1,200f4acc
+2526,2025-10-04 Leeds United-Tottenham,7,Sat,2025-10-04,2025-10-04 12:30:00,12:30,Leeds United,Tottenham,1.0,2.0,A,1.7,0.6,1.1,1–2,3e588df8
+2526,2025-10-04 Arsenal-West Ham,7,Sat,2025-10-04,2025-10-04 15:00:00,15:00,Arsenal,West Ham,2.0,0.0,H,2.8,0.4,2.4,2–0,266bddc6
+2526,2025-10-04 Manchester Utd-Sunderland,7,Sat,2025-10-04,2025-10-04 15:00:00,15:00,Manchester Utd,Sunderland,2.0,0.0,H,1.8,0.7,1.1,2–0,e33ea33d
+2526,2025-10-04 Chelsea-Liverpool,7,Sat,2025-10-04,2025-10-04 17:30:00,17:30,Chelsea,Liverpool,2.0,1.0,H,1.0,1.9,-0.9,2–1,780d534e
+2526,2025-10-05 Newcastle Utd-Nott'ham Forest,7,Sun,2025-10-05,2025-10-05 14:00:00,14:00,Newcastle Utd,Nott'ham Forest,2.0,0.0,H,3.2,0.2,3.0,2–0,e33f1657
+2526,2025-10-05 Wolves-Brighton,7,Sun,2025-10-05,2025-10-05 14:00:00,14:00,Wolves,Brighton,1.0,1.0,D,0.6,0.9,-0.3,1–1,1314f9fd
+2526,2025-10-05 Everton-Crystal Palace,7,Sun,2025-10-05,2025-10-05 14:00:00,14:00,Everton,Crystal Palace,2.0,1.0,H,2.0,1.5,0.5,2–1,88e53add
+2526,2025-10-05 Aston Villa-Burnley,7,Sun,2025-10-05,2025-10-05 14:00:00,14:00,Aston Villa,Burnley,2.0,1.0,H,1.1,0.4,0.7,2–1,db870461
+2526,2025-10-05 Brentford-Manchester City,7,Sun,2025-10-05,2025-10-05 16:30:00,16:30,Brentford,Manchester City,0.0,1.0,A,0.7,0.8,-0.1,0–1,8c0ee359
+2526,2025-10-18 Nott'ham Forest-Chelsea,8,Sat,2025-10-18,2025-10-18 12:30:00,12:30,Nott'ham Forest,Chelsea,0.0,3.0,A,2.2,1.7,0.5,0–3,b3ac7e40
+2526,2025-10-18 Brighton-Newcastle Utd,8,Sat,2025-10-18,2025-10-18 15:00:00,15:00,Brighton,Newcastle Utd,2.0,1.0,H,0.9,1.4,-0.5,2–1,7c25388b
+2526,2025-10-18 Burnley-Leeds United,8,Sat,2025-10-18,2025-10-18 15:00:00,15:00,Burnley,Leeds United,2.0,0.0,H,0.5,2.4,-1.9,2–0,a31356f3
+2526,2025-10-18 Crystal Palace-Bournemouth,8,Sat,2025-10-18,2025-10-18 15:00:00,15:00,Crystal Palace,Bournemouth,3.0,3.0,D,4.4,2.0,2.4,3–3,7a0ab06b
+2526,2025-10-18 Manchester City-Everton,8,Sat,2025-10-18,2025-10-18 15:00:00,15:00,Manchester City,Everton,2.0,0.0,H,2.3,1.1,1.2,2–0,1340e41a
+2526,2025-10-18 Sunderland-Wolves,8,Sat,2025-10-18,2025-10-18 15:00:00,15:00,Sunderland,Wolves,2.0,0.0,H,0.6,0.8,-0.2,2–0,fe212874
+2526,2025-10-18 Fulham-Arsenal,8,Sat,2025-10-18,2025-10-18 17:30:00,17:30,Fulham,Arsenal,0.0,1.0,A,0.4,1.8,-1.4,0–1,94eefc1d
+2526,2025-10-19 Tottenham-Aston Villa,8,Sun,2025-10-19,2025-10-19 14:00:00,14:00,Tottenham,Aston Villa,1.0,2.0,A,0.9,0.3,0.6,1–2,810c0cb9
+2526,2025-10-19 Liverpool-Manchester Utd,8,Sun,2025-10-19,2025-10-19 16:30:00,16:30,Liverpool,Manchester Utd,1.0,2.0,A,2.6,1.3,1.3,1–2,cbec79a5
+2526,2025-10-20 West Ham-Brentford,8,Mon,2025-10-20,2025-10-20 20:00:00,20:00,West Ham,Brentford,0.0,2.0,A,0.4,2.3,-1.9,0–2,3322a47b
+2526,2025-10-24 Leeds United-West Ham,9,Fri,2025-10-24,2025-10-24 20:00:00,20:00,Leeds United,West Ham,2.0,1.0,H,1.5,0.6,0.9,2–1,236e3e4c
+2526,2025-10-25 Chelsea-Sunderland,9,Sat,2025-10-25,2025-10-25 15:00:00,15:00,Chelsea,Sunderland,1.0,2.0,A,0.9,1.2,-0.3,1–2,cfda878f
+2526,2025-10-25 Newcastle Utd-Fulham,9,Sat,2025-10-25,2025-10-25 15:00:00,15:00,Newcastle Utd,Fulham,2.0,1.0,H,2.1,1.3,0.8,2–1,0f6b6849
+2526,2025-10-25 Manchester Utd-Brighton,9,Sat,2025-10-25,2025-10-25 17:30:00,17:30,Manchester Utd,Brighton,4.0,2.0,H,1.3,1.1,0.2,4–2,a190da2c
+2526,2025-10-25 Brentford-Liverpool,9,Sat,2025-10-25,2025-10-25 20:00:00,20:00,Brentford,Liverpool,3.0,2.0,H,2.7,2.2,0.5,3–2,26e5ca72
+2526,2025-10-26 Arsenal-Crystal Palace,9,Sun,2025-10-26,2025-10-26 14:00:00,14:00,Arsenal,Crystal Palace,1.0,0.0,H,0.9,0.5,0.4,1–0,8e08b6c9
+2526,2025-10-26 Aston Villa-Manchester City,9,Sun,2025-10-26,2025-10-26 14:00:00,14:00,Aston Villa,Manchester City,1.0,0.0,H,0.8,1.2,-0.4,1–0,2324c097
+2526,2025-10-26 Bournemouth-Nott'ham Forest,9,Sun,2025-10-26,2025-10-26 14:00:00,14:00,Bournemouth,Nott'ham Forest,2.0,0.0,H,0.6,0.4,0.2,2–0,0676a57a
+2526,2025-10-26 Wolves-Burnley,9,Sun,2025-10-26,2025-10-26 14:00:00,14:00,Wolves,Burnley,2.0,3.0,A,2.3,1.4,0.9,2–3,28244556
+2526,2025-10-26 Everton-Tottenham,9,Sun,2025-10-26,2025-10-26 16:30:00,16:30,Everton,Tottenham,0.0,3.0,A,1.7,1.7,0.0,0–3,4234aaa9
+2526,2025-11-01 Brighton-Leeds United,10,Sat,2025-11-01,2025-11-01 15:00:00,15:00,Brighton,Leeds United,3.0,0.0,H,3.0,0.5,2.5,3–0,40e608f4
+2526,2025-11-01 Burnley-Arsenal,10,Sat,2025-11-01,2025-11-01 15:00:00,15:00,Burnley,Arsenal,0.0,2.0,A,0.4,2.3,-1.9,0–2,2e2f2939
+2526,2025-11-01 Crystal Palace-Brentford,10,Sat,2025-11-01,2025-11-01 15:00:00,15:00,Crystal Palace,Brentford,2.0,0.0,H,0.7,0.5,0.2,2–0,96c4864b
+2526,2025-11-01 Fulham-Wolves,10,Sat,2025-11-01,2025-11-01 15:00:00,15:00,Fulham,Wolves,3.0,0.0,H,1.3,0.2,1.1,3–0,03f6bccd
+2526,2025-11-01 Nott'ham Forest-Manchester Utd,10,Sat,2025-11-01,2025-11-01 15:00:00,15:00,Nott'ham Forest,Manchester Utd,2.0,2.0,D,1.9,1.2,0.7,2–2,6f99be65
+2526,2025-11-01 Tottenham-Chelsea,10,Sat,2025-11-01,2025-11-01 17:30:00,17:30,Tottenham,Chelsea,0.0,1.0,A,0.1,3.7,-3.6,0–1,cb498e0b
+2526,2025-11-01 Liverpool-Aston Villa,10,Sat,2025-11-01,2025-11-01 20:00:00,20:00,Liverpool,Aston Villa,2.0,0.0,H,1.2,0.4,0.8,2–0,c15115cb
+2526,2025-11-02 West Ham-Newcastle Utd,10,Sun,2025-11-02,2025-11-02 14:00:00,14:00,West Ham,Newcastle Utd,3.0,1.0,H,1.7,0.5,1.2,3–1,55587dfc
+2526,2025-11-02 Manchester City-Bournemouth,10,Sun,2025-11-02,2025-11-02 16:30:00,16:30,Manchester City,Bournemouth,3.0,1.0,H,2.2,0.6,1.6,3–1,cc77588b
+2526,2025-11-03 Sunderland-Everton,10,Mon,2025-11-03,2025-11-03 20:00:00,20:00,Sunderland,Everton,1.0,1.0,D,1.2,0.9,0.3,1–1,bb37daa2
+2526,2025-11-08 Tottenham-Manchester Utd,11,Sat,2025-11-08,2025-11-08 12:30:00,12:30,Tottenham,Manchester Utd,2.0,2.0,D,0.9,0.8,0.1,2–2,ad74e791
+2526,2025-11-08 Everton-Fulham,11,Sat,2025-11-08,2025-11-08 15:00:00,15:00,Everton,Fulham,2.0,0.0,H,1.4,0.4,1.0,2–0,0e46b968
+2526,2025-11-08 West Ham-Burnley,11,Sat,2025-11-08,2025-11-08 15:00:00,15:00,West Ham,Burnley,3.0,2.0,H,3.0,1.0,2.0,3–2,9a904d13
+2526,2025-11-08 Sunderland-Arsenal,11,Sat,2025-11-08,2025-11-08 17:30:00,17:30,Sunderland,Arsenal,2.0,2.0,D,0.4,1.9,-1.5,2–2,34884979
+2526,2025-11-08 Chelsea-Wolves,11,Sat,2025-11-08,2025-11-08 20:00:00,20:00,Chelsea,Wolves,3.0,0.0,H,3.3,0.2,3.1,3–0,098d4b9c
+2526,2025-11-09 Aston Villa-Bournemouth,11,Sun,2025-11-09,2025-11-09 14:00:00,14:00,Aston Villa,Bournemouth,4.0,0.0,H,1.7,1.6,0.1,4–0,b333094b
+2526,2025-11-09 Brentford-Newcastle Utd,11,Sun,2025-11-09,2025-11-09 14:00:00,14:00,Brentford,Newcastle Utd,3.0,1.0,H,2.3,0.4,1.9,3–1,7398b723
+2526,2025-11-09 Crystal Palace-Brighton,11,Sun,2025-11-09,2025-11-09 14:00:00,14:00,Crystal Palace,Brighton,0.0,0.0,D,0.7,0.4,0.3,0–0,d6740601
+2526,2025-11-09 Nott'ham Forest-Leeds United,11,Sun,2025-11-09,2025-11-09 14:00:00,14:00,Nott'ham Forest,Leeds United,3.0,1.0,H,2.5,0.7,1.8,3–1,c2217a56
+2526,2025-11-09 Manchester City-Liverpool,11,Sun,2025-11-09,2025-11-09 16:30:00,16:30,Manchester City,Liverpool,3.0,0.0,H,1.5,0.7,0.8,3–0,a126a64c
+2526,2025-11-22 Burnley-Chelsea,12,Sat,2025-11-22,2025-11-22 12:30:00,12:30,Burnley,Chelsea,0.0,2.0,A,0.4,1.7,-1.3,0–2,43c673dd
+2526,2025-11-22 Liverpool-Nott'ham Forest,12,Sat,2025-11-22,2025-11-22 15:00:00,15:00,Liverpool,Nott'ham Forest,0.0,3.0,A,1.9,1.6,0.3,0–3,2180fc9b
+2526,2025-11-22 Wolves-Crystal Palace,12,Sat,2025-11-22,2025-11-22 15:00:00,15:00,Wolves,Crystal Palace,0.0,2.0,A,1.8,1.3,0.5,0–2,c90ed936
+2526,2025-11-22 Fulham-Sunderland,12,Sat,2025-11-22,2025-11-22 15:00:00,15:00,Fulham,Sunderland,1.0,0.0,H,2.1,0.2,1.9,1–0,5cd7ef12
+2526,2025-11-22 Brighton-Brentford,12,Sat,2025-11-22,2025-11-22 15:00:00,15:00,Brighton,Brentford,2.0,1.0,H,1.2,2.0,-0.8,2–1,3ad15355
+2526,2025-11-22 Bournemouth-West Ham,12,Sat,2025-11-22,2025-11-22 15:00:00,15:00,Bournemouth,West Ham,2.0,2.0,D,3.9,0.6,3.3,2–2,f5c9621e
+2526,2025-11-22 Newcastle Utd-Manchester City,12,Sat,2025-11-22,2025-11-22 17:30:00,17:30,Newcastle Utd,Manchester City,2.0,1.0,H,2.3,2.5,-0.2,2–1,efd005dc
+2526,2025-11-23 Leeds United-Aston Villa,12,Sun,2025-11-23,2025-11-23 14:00:00,14:00,Leeds United,Aston Villa,1.0,2.0,A,1.6,1.6,0.0,1–2,53a69c4e
+2526,2025-11-23 Arsenal-Tottenham,12,Sun,2025-11-23,2025-11-23 16:30:00,16:30,Arsenal,Tottenham,4.0,1.0,H,1.9,0.1,1.8,4–1,51a5792d
+2526,2025-11-24 Manchester Utd-Everton,12,Mon,2025-11-24,2025-11-24 20:00:00,20:00,Manchester Utd,Everton,0.0,1.0,A,1.7,0.2,1.5,0–1,69a9c9a3
+2526,2025-11-29 Brentford-Burnley,13,Sat,2025-11-29,2025-11-29 15:00:00,15:00,Brentford,Burnley,,,,,,,,
+2526,2025-11-29 Manchester City-Leeds United,13,Sat,2025-11-29,2025-11-29 15:00:00,15:00,Manchester City,Leeds United,,,,,,,,
+2526,2025-11-29 Sunderland-Bournemouth,13,Sat,2025-11-29,2025-11-29 15:00:00,15:00,Sunderland,Bournemouth,,,,,,,,
+2526,2025-11-29 Everton-Newcastle Utd,13,Sat,2025-11-29,2025-11-29 17:30:00,17:30,Everton,Newcastle Utd,,,,,,,,
+2526,2025-11-29 Tottenham-Fulham,13,Sat,2025-11-29,2025-11-29 20:00:00,20:00,Tottenham,Fulham,,,,,,,,
+2526,2025-11-30 Crystal Palace-Manchester Utd,13,Sun,2025-11-30,2025-11-30 12:00:00,12:00,Crystal Palace,Manchester Utd,,,,,,,,
+2526,2025-11-30 West Ham-Liverpool,13,Sun,2025-11-30,2025-11-30 14:05:00,14:05,West Ham,Liverpool,,,,,,,,
+2526,2025-11-30 Nott'ham Forest-Brighton,13,Sun,2025-11-30,2025-11-30 14:05:00,14:05,Nott'ham Forest,Brighton,,,,,,,,
+2526,2025-11-30 Aston Villa-Wolves,13,Sun,2025-11-30,2025-11-30 14:05:00,14:05,Aston Villa,Wolves,,,,,,,,
+2526,2025-11-30 Chelsea-Arsenal,13,Sun,2025-11-30,2025-11-30 16:30:00,16:30,Chelsea,Arsenal,,,,,,,,
+2526,2025-12-02 Bournemouth-Everton,14,Tue,2025-12-02,2025-12-02 19:30:00,19:30,Bournemouth,Everton,,,,,,,,
+2526,2025-12-02 Fulham-Manchester City,14,Tue,2025-12-02,2025-12-02 19:30:00,19:30,Fulham,Manchester City,,,,,,,,
+2526,2025-12-02 Newcastle Utd-Tottenham,14,Tue,2025-12-02,2025-12-02 20:15:00,20:15,Newcastle Utd,Tottenham,,,,,,,,
+2526,2025-12-03 Arsenal-Brentford,14,Wed,2025-12-03,2025-12-03 19:30:00,19:30,Arsenal,Brentford,,,,,,,,
+2526,2025-12-03 Brighton-Aston Villa,14,Wed,2025-12-03,2025-12-03 19:30:00,19:30,Brighton,Aston Villa,,,,,,,,
+2526,2025-12-03 Burnley-Crystal Palace,14,Wed,2025-12-03,2025-12-03 19:30:00,19:30,Burnley,Crystal Palace,,,,,,,,
+2526,2025-12-03 Wolves-Nott'ham Forest,14,Wed,2025-12-03,2025-12-03 19:30:00,19:30,Wolves,Nott'ham Forest,,,,,,,,
+2526,2025-12-03 Leeds United-Chelsea,14,Wed,2025-12-03,2025-12-03 20:15:00,20:15,Leeds United,Chelsea,,,,,,,,
+2526,2025-12-03 Liverpool-Sunderland,14,Wed,2025-12-03,2025-12-03 20:15:00,20:15,Liverpool,Sunderland,,,,,,,,
+2526,2025-12-04 Manchester Utd-West Ham,14,Thu,2025-12-04,2025-12-04 20:00:00,20:00,Manchester Utd,West Ham,,,,,,,,
+2526,2025-12-06 Aston Villa-Arsenal,15,Sat,2025-12-06,2025-12-06 12:30:00,12:30,Aston Villa,Arsenal,,,,,,,,
+2526,2025-12-06 Newcastle Utd-Burnley,15,Sat,2025-12-06,2025-12-06 15:00:00,15:00,Newcastle Utd,Burnley,,,,,,,,
+2526,2025-12-06 Tottenham-Brentford,15,Sat,2025-12-06,2025-12-06 15:00:00,15:00,Tottenham,Brentford,,,,,,,,
+2526,2025-12-06 Manchester City-Sunderland,15,Sat,2025-12-06,2025-12-06 15:00:00,15:00,Manchester City,Sunderland,,,,,,,,
+2526,2025-12-06 Bournemouth-Chelsea,15,Sat,2025-12-06,2025-12-06 15:00:00,15:00,Bournemouth,Chelsea,,,,,,,,
+2526,2025-12-06 Everton-Nott'ham Forest,15,Sat,2025-12-06,2025-12-06 15:00:00,15:00,Everton,Nott'ham Forest,,,,,,,,
+2526,2025-12-06 Leeds United-Liverpool,15,Sat,2025-12-06,2025-12-06 17:30:00,17:30,Leeds United,Liverpool,,,,,,,,
+2526,2025-12-07 Brighton-West Ham,15,Sun,2025-12-07,2025-12-07 14:00:00,14:00,Brighton,West Ham,,,,,,,,
+2526,2025-12-07 Fulham-Crystal Palace,15,Sun,2025-12-07,2025-12-07 16:30:00,16:30,Fulham,Crystal Palace,,,,,,,,
+2526,2025-12-08 Wolves-Manchester Utd,15,Mon,2025-12-08,2025-12-08 20:00:00,20:00,Wolves,Manchester Utd,,,,,,,,
+2526,2025-12-13 Chelsea-Everton,16,Sat,2025-12-13,2025-12-13 15:00:00,15:00,Chelsea,Everton,,,,,,,,
+2526,2025-12-13 Liverpool-Brighton,16,Sat,2025-12-13,2025-12-13 15:00:00,15:00,Liverpool,Brighton,,,,,,,,
+2526,2025-12-13 Burnley-Fulham,16,Sat,2025-12-13,2025-12-13 17:30:00,17:30,Burnley,Fulham,,,,,,,,
+2526,2025-12-13 Arsenal-Wolves,16,Sat,2025-12-13,2025-12-13 20:00:00,20:00,Arsenal,Wolves,,,,,,,,
+2526,2025-12-14 Crystal Palace-Manchester City,16,Sun,2025-12-14,2025-12-14 14:00:00,14:00,Crystal Palace,Manchester City,,,,,,,,
+2526,2025-12-14 Nott'ham Forest-Tottenham,16,Sun,2025-12-14,2025-12-14 14:00:00,14:00,Nott'ham Forest,Tottenham,,,,,,,,
+2526,2025-12-14 Sunderland-Newcastle Utd,16,Sun,2025-12-14,2025-12-14 14:00:00,14:00,Sunderland,Newcastle Utd,,,,,,,,
+2526,2025-12-14 West Ham-Aston Villa,16,Sun,2025-12-14,2025-12-14 14:00:00,14:00,West Ham,Aston Villa,,,,,,,,
+2526,2025-12-14 Brentford-Leeds United,16,Sun,2025-12-14,2025-12-14 16:30:00,16:30,Brentford,Leeds United,,,,,,,,
+2526,2025-12-15 Manchester Utd-Bournemouth,16,Mon,2025-12-15,2025-12-15 20:00:00,20:00,Manchester Utd,Bournemouth,,,,,,,,
+2526,2025-12-20 Newcastle Utd-Chelsea,17,Sat,2025-12-20,2025-12-20 12:30:00,12:30,Newcastle Utd,Chelsea,,,,,,,,
+2526,2025-12-20 Wolves-Brentford,17,Sat,2025-12-20,2025-12-20 15:00:00,15:00,Wolves,Brentford,,,,,,,,
+2526,2025-12-20 Manchester City-West Ham,17,Sat,2025-12-20,2025-12-20 15:00:00,15:00,Manchester City,West Ham,,,,,,,,
+2526,2025-12-20 Bournemouth-Burnley,17,Sat,2025-12-20,2025-12-20 15:00:00,15:00,Bournemouth,Burnley,,,,,,,,
+2526,2025-12-20 Brighton-Sunderland,17,Sat,2025-12-20,2025-12-20 15:00:00,15:00,Brighton,Sunderland,,,,,,,,
+2526,2025-12-20 Tottenham-Liverpool,17,Sat,2025-12-20,2025-12-20 17:30:00,17:30,Tottenham,Liverpool,,,,,,,,
+2526,2025-12-20 Everton-Arsenal,17,Sat,2025-12-20,2025-12-20 20:00:00,20:00,Everton,Arsenal,,,,,,,,
+2526,2025-12-20 Leeds United-Crystal Palace,17,Sat,2025-12-20,2025-12-20 20:00:00,20:00,Leeds United,Crystal Palace,,,,,,,,
+2526,2025-12-21 Aston Villa-Manchester Utd,17,Sun,2025-12-21,2025-12-21 16:30:00,16:30,Aston Villa,Manchester Utd,,,,,,,,
+2526,2025-12-22 Fulham-Nott'ham Forest,17,Mon,2025-12-22,2025-12-22 20:00:00,20:00,Fulham,Nott'ham Forest,,,,,,,,
+2526,2025-12-26 Manchester Utd-Newcastle Utd,18,Fri,2025-12-26,2025-12-26 20:00:00,20:00,Manchester Utd,Newcastle Utd,,,,,,,,
+2526,2025-12-27 Nott'ham Forest-Manchester City,18,Sat,2025-12-27,2025-12-27 12:30:00,12:30,Nott'ham Forest,Manchester City,,,,,,,,
+2526,2025-12-27 Liverpool-Wolves,18,Sat,2025-12-27,2025-12-27 15:00:00,15:00,Liverpool,Wolves,,,,,,,,
+2526,2025-12-27 Arsenal-Brighton,18,Sat,2025-12-27,2025-12-27 15:00:00,15:00,Arsenal,Brighton,,,,,,,,
+2526,2025-12-27 Brentford-Bournemouth,18,Sat,2025-12-27,2025-12-27 15:00:00,15:00,Brentford,Bournemouth,,,,,,,,
+2526,2025-12-27 Burnley-Everton,18,Sat,2025-12-27,2025-12-27 15:00:00,15:00,Burnley,Everton,,,,,,,,
+2526,2025-12-27 West Ham-Fulham,18,Sat,2025-12-27,2025-12-27 15:00:00,15:00,West Ham,Fulham,,,,,,,,
+2526,2025-12-27 Chelsea-Aston Villa,18,Sat,2025-12-27,2025-12-27 17:30:00,17:30,Chelsea,Aston Villa,,,,,,,,
+2526,2025-12-28 Sunderland-Leeds United,18,Sun,2025-12-28,2025-12-28 14:00:00,14:00,Sunderland,Leeds United,,,,,,,,
+2526,2025-12-28 Crystal Palace-Tottenham,18,Sun,2025-12-28,2025-12-28 16:30:00,16:30,Crystal Palace,Tottenham,,,,,,,,
+2526,2025-12-30 West Ham-Brighton,19,Tue,2025-12-30,2025-12-30 19:30:00,19:30,West Ham,Brighton,,,,,,,,
+2526,2025-12-30 Nott'ham Forest-Everton,19,Tue,2025-12-30,2025-12-30 19:30:00,19:30,Nott'ham Forest,Everton,,,,,,,,
+2526,2025-12-30 Burnley-Newcastle Utd,19,Tue,2025-12-30,2025-12-30 19:30:00,19:30,Burnley,Newcastle Utd,,,,,,,,
+2526,2025-12-30 Chelsea-Bournemouth,19,Tue,2025-12-30,2025-12-30 19:30:00,19:30,Chelsea,Bournemouth,,,,,,,,
+2526,2025-12-30 Arsenal-Aston Villa,19,Tue,2025-12-30,2025-12-30 20:15:00,20:15,Arsenal,Aston Villa,,,,,,,,
+2526,2025-12-30 Manchester Utd-Wolves,19,Tue,2025-12-30,2025-12-30 20:15:00,20:15,Manchester Utd,Wolves,,,,,,,,
+2526,2026-01-01 Crystal Palace-Fulham,19,Thu,2026-01-01,2026-01-01 17:30:00,17:30,Crystal Palace,Fulham,,,,,,,,
+2526,2026-01-01 Liverpool-Leeds United,19,Thu,2026-01-01,2026-01-01 17:30:00,17:30,Liverpool,Leeds United,,,,,,,,
+2526,2026-01-01 Brentford-Tottenham,19,Thu,2026-01-01,2026-01-01 20:00:00,20:00,Brentford,Tottenham,,,,,,,,
+2526,2026-01-01 Sunderland-Manchester City,19,Thu,2026-01-01,2026-01-01 20:00:00,20:00,Sunderland,Manchester City,,,,,,,,
+2526,2026-01-03 Aston Villa-Nott'ham Forest,20,Sat,2026-01-03,2026-01-03 12:30:00,12:30,Aston Villa,Nott'ham Forest,,,,,,,,
+2526,2026-01-03 Brighton-Burnley,20,Sat,2026-01-03,2026-01-03 15:00:00,15:00,Brighton,Burnley,,,,,,,,
+2526,2026-01-03 Wolves-West Ham,20,Sat,2026-01-03,2026-01-03 15:00:00,15:00,Wolves,West Ham,,,,,,,,
+2526,2026-01-03 Bournemouth-Arsenal,20,Sat,2026-01-03,2026-01-03 17:30:00,17:30,Bournemouth,Arsenal,,,,,,,,
+2526,2026-01-04 Leeds United-Manchester Utd,20,Sun,2026-01-04,2026-01-04 12:30:00,12:30,Leeds United,Manchester Utd,,,,,,,,
+2526,2026-01-04 Tottenham-Sunderland,20,Sun,2026-01-04,2026-01-04 15:00:00,15:00,Tottenham,Sunderland,,,,,,,,
+2526,2026-01-04 Newcastle Utd-Crystal Palace,20,Sun,2026-01-04,2026-01-04 15:00:00,15:00,Newcastle Utd,Crystal Palace,,,,,,,,
+2526,2026-01-04 Fulham-Liverpool,20,Sun,2026-01-04,2026-01-04 15:00:00,15:00,Fulham,Liverpool,,,,,,,,
+2526,2026-01-04 Everton-Brentford,20,Sun,2026-01-04,2026-01-04 15:00:00,15:00,Everton,Brentford,,,,,,,,
+2526,2026-01-04 Manchester City-Chelsea,20,Sun,2026-01-04,2026-01-04 17:30:00,17:30,Manchester City,Chelsea,,,,,,,,
+2526,2026-01-06 West Ham-Nott'ham Forest,21,Tue,2026-01-06,2026-01-06 20:00:00,20:00,West Ham,Nott'ham Forest,,,,,,,,
+2526,2026-01-07 Manchester City-Brighton,21,Wed,2026-01-07,2026-01-07 19:30:00,19:30,Manchester City,Brighton,,,,,,,,
+2526,2026-01-07 Fulham-Chelsea,21,Wed,2026-01-07,2026-01-07 19:30:00,19:30,Fulham,Chelsea,,,,,,,,
+2526,2026-01-07 Everton-Wolves,21,Wed,2026-01-07,2026-01-07 19:30:00,19:30,Everton,Wolves,,,,,,,,
+2526,2026-01-07 Crystal Palace-Aston Villa,21,Wed,2026-01-07,2026-01-07 19:30:00,19:30,Crystal Palace,Aston Villa,,,,,,,,
+2526,2026-01-07 Brentford-Sunderland,21,Wed,2026-01-07,2026-01-07 19:30:00,19:30,Brentford,Sunderland,,,,,,,,
+2526,2026-01-07 Bournemouth-Tottenham,21,Wed,2026-01-07,2026-01-07 19:30:00,19:30,Bournemouth,Tottenham,,,,,,,,
+2526,2026-01-07 Burnley-Manchester Utd,21,Wed,2026-01-07,2026-01-07 20:15:00,20:15,Burnley,Manchester Utd,,,,,,,,
+2526,2026-01-07 Newcastle Utd-Leeds United,21,Wed,2026-01-07,2026-01-07 20:15:00,20:15,Newcastle Utd,Leeds United,,,,,,,,
+2526,2026-01-08 Arsenal-Liverpool,21,Thu,2026-01-08,2026-01-08 20:00:00,20:00,Arsenal,Liverpool,,,,,,,,
+2526,2026-01-17 Manchester Utd-Manchester City,22,Sat,2026-01-17,2026-01-17 12:30:00,12:30,Manchester Utd,Manchester City,,,,,,,,
+2526,2026-01-17 Tottenham-West Ham,22,Sat,2026-01-17,2026-01-17 15:00:00,15:00,Tottenham,West Ham,,,,,,,,
+2526,2026-01-17 Sunderland-Crystal Palace,22,Sat,2026-01-17,2026-01-17 15:00:00,15:00,Sunderland,Crystal Palace,,,,,,,,
+2526,2026-01-17 Chelsea-Brentford,22,Sat,2026-01-17,2026-01-17 15:00:00,15:00,Chelsea,Brentford,,,,,,,,
+2526,2026-01-17 Leeds United-Fulham,22,Sat,2026-01-17,2026-01-17 15:00:00,15:00,Leeds United,Fulham,,,,,,,,
+2526,2026-01-17 Liverpool-Burnley,22,Sat,2026-01-17,2026-01-17 15:00:00,15:00,Liverpool,Burnley,,,,,,,,
+2526,2026-01-17 Nott'ham Forest-Arsenal,22,Sat,2026-01-17,2026-01-17 17:30:00,17:30,Nott'ham Forest,Arsenal,,,,,,,,
+2526,2026-01-18 Wolves-Newcastle Utd,22,Sun,2026-01-18,2026-01-18 14:00:00,14:00,Wolves,Newcastle Utd,,,,,,,,
+2526,2026-01-18 Aston Villa-Everton,22,Sun,2026-01-18,2026-01-18 16:30:00,16:30,Aston Villa,Everton,,,,,,,,
+2526,2026-01-19 Brighton-Bournemouth,22,Mon,2026-01-19,2026-01-19 20:00:00,20:00,Brighton,Bournemouth,,,,,,,,
+2526,2026-01-24 West Ham-Sunderland,23,Sat,2026-01-24,2026-01-24 12:30:00,12:30,West Ham,Sunderland,,,,,,,,
+2526,2026-01-24 Burnley-Tottenham,23,Sat,2026-01-24,2026-01-24 15:00:00,15:00,Burnley,Tottenham,,,,,,,,
+2526,2026-01-24 Fulham-Brighton,23,Sat,2026-01-24,2026-01-24 15:00:00,15:00,Fulham,Brighton,,,,,,,,
+2526,2026-01-24 Manchester City-Wolves,23,Sat,2026-01-24,2026-01-24 15:00:00,15:00,Manchester City,Wolves,,,,,,,,
+2526,2026-01-24 Bournemouth-Liverpool,23,Sat,2026-01-24,2026-01-24 17:30:00,17:30,Bournemouth,Liverpool,,,,,,,,
+2526,2026-01-25 Newcastle Utd-Aston Villa,23,Sun,2026-01-25,2026-01-25 14:00:00,14:00,Newcastle Utd,Aston Villa,,,,,,,,
+2526,2026-01-25 Brentford-Nott'ham Forest,23,Sun,2026-01-25,2026-01-25 14:00:00,14:00,Brentford,Nott'ham Forest,,,,,,,,
+2526,2026-01-25 Crystal Palace-Chelsea,23,Sun,2026-01-25,2026-01-25 14:00:00,14:00,Crystal Palace,Chelsea,,,,,,,,
+2526,2026-01-25 Arsenal-Manchester Utd,23,Sun,2026-01-25,2026-01-25 16:30:00,16:30,Arsenal,Manchester Utd,,,,,,,,
+2526,2026-01-26 Everton-Leeds United,23,Mon,2026-01-26,2026-01-26 20:00:00,20:00,Everton,Leeds United,,,,,,,,
+2526,2026-01-31 Leeds United-Arsenal,24,Sat,2026-01-31,2026-01-31 15:00:00,15:00,Leeds United,Arsenal,,,,,,,,
+2526,2026-01-31 Wolves-Bournemouth,24,Sat,2026-01-31,2026-01-31 15:00:00,15:00,Wolves,Bournemouth,,,,,,,,
+2526,2026-01-31 Brighton-Everton,24,Sat,2026-01-31,2026-01-31 15:00:00,15:00,Brighton,Everton,,,,,,,,
+2526,2026-01-31 Chelsea-West Ham,24,Sat,2026-01-31,2026-01-31 17:30:00,17:30,Chelsea,West Ham,,,,,,,,
+2526,2026-01-31 Liverpool-Newcastle Utd,24,Sat,2026-01-31,2026-01-31 20:00:00,20:00,Liverpool,Newcastle Utd,,,,,,,,
+2526,2026-02-01 Aston Villa-Brentford,24,Sun,2026-02-01,2026-02-01 14:00:00,14:00,Aston Villa,Brentford,,,,,,,,
+2526,2026-02-01 Manchester Utd-Fulham,24,Sun,2026-02-01,2026-02-01 14:00:00,14:00,Manchester Utd,Fulham,,,,,,,,
+2526,2026-02-01 Nott'ham Forest-Crystal Palace,24,Sun,2026-02-01,2026-02-01 14:00:00,14:00,Nott'ham Forest,Crystal Palace,,,,,,,,
+2526,2026-02-01 Tottenham-Manchester City,24,Sun,2026-02-01,2026-02-01 16:30:00,16:30,Tottenham,Manchester City,,,,,,,,
+2526,2026-02-02 Sunderland-Burnley,24,Mon,2026-02-02,2026-02-02 20:00:00,20:00,Sunderland,Burnley,,,,,,,,
+2526,2026-02-07 Brighton-Crystal Palace,25,Sat,2026-02-07,2026-02-07 15:00:00,15:00,Brighton,Crystal Palace,,,,,,,,
+2526,2026-02-07 Bournemouth-Aston Villa,25,Sat,2026-02-07,2026-02-07 15:00:00,15:00,Bournemouth,Aston Villa,,,,,,,,
+2526,2026-02-07 Arsenal-Sunderland,25,Sat,2026-02-07,2026-02-07 15:00:00,15:00,Arsenal,Sunderland,,,,,,,,
+2526,2026-02-07 Burnley-West Ham,25,Sat,2026-02-07,2026-02-07 15:00:00,15:00,Burnley,West Ham,,,,,,,,
+2526,2026-02-07 Wolves-Chelsea,25,Sat,2026-02-07,2026-02-07 15:00:00,15:00,Wolves,Chelsea,,,,,,,,
+2526,2026-02-07 Leeds United-Nott'ham Forest,25,Sat,2026-02-07,2026-02-07 15:00:00,15:00,Leeds United,Nott'ham Forest,,,,,,,,
+2526,2026-02-07 Liverpool-Manchester City,25,Sat,2026-02-07,2026-02-07 15:00:00,15:00,Liverpool,Manchester City,,,,,,,,
+2526,2026-02-07 Manchester Utd-Tottenham,25,Sat,2026-02-07,2026-02-07 15:00:00,15:00,Manchester Utd,Tottenham,,,,,,,,
+2526,2026-02-07 Fulham-Everton,25,Sat,2026-02-07,2026-02-07 15:00:00,15:00,Fulham,Everton,,,,,,,,
+2526,2026-02-07 Newcastle Utd-Brentford,25,Sat,2026-02-07,2026-02-07 15:00:00,15:00,Newcastle Utd,Brentford,,,,,,,,
+2526,2026-02-11 Aston Villa-Brighton,26,Wed,2026-02-11,2026-02-11 20:00:00,20:00,Aston Villa,Brighton,,,,,,,,
+2526,2026-02-11 Brentford-Arsenal,26,Wed,2026-02-11,2026-02-11 20:00:00,20:00,Brentford,Arsenal,,,,,,,,
+2526,2026-02-11 Crystal Palace-Burnley,26,Wed,2026-02-11,2026-02-11 20:00:00,20:00,Crystal Palace,Burnley,,,,,,,,
+2526,2026-02-11 Everton-Bournemouth,26,Wed,2026-02-11,2026-02-11 20:00:00,20:00,Everton,Bournemouth,,,,,,,,
+2526,2026-02-11 Chelsea-Leeds United,26,Wed,2026-02-11,2026-02-11 20:00:00,20:00,Chelsea,Leeds United,,,,,,,,
+2526,2026-02-11 Nott'ham Forest-Wolves,26,Wed,2026-02-11,2026-02-11 20:00:00,20:00,Nott'ham Forest,Wolves,,,,,,,,
+2526,2026-02-11 West Ham-Manchester Utd,26,Wed,2026-02-11,2026-02-11 20:00:00,20:00,West Ham,Manchester Utd,,,,,,,,
+2526,2026-02-11 Tottenham-Newcastle Utd,26,Wed,2026-02-11,2026-02-11 20:00:00,20:00,Tottenham,Newcastle Utd,,,,,,,,
+2526,2026-02-11 Manchester City-Fulham,26,Wed,2026-02-11,2026-02-11 20:00:00,20:00,Manchester City,Fulham,,,,,,,,
+2526,2026-02-11 Sunderland-Liverpool,26,Wed,2026-02-11,2026-02-11 20:00:00,20:00,Sunderland,Liverpool,,,,,,,,
+2526,2026-02-21 Everton-Manchester Utd,27,Sat,2026-02-21,2026-02-21 15:00:00,15:00,Everton,Manchester Utd,,,,,,,,
+2526,2026-02-21 Nott'ham Forest-Liverpool,27,Sat,2026-02-21,2026-02-21 15:00:00,15:00,Nott'ham Forest,Liverpool,,,,,,,,
+2526,2026-02-21 Tottenham-Arsenal,27,Sat,2026-02-21,2026-02-21 15:00:00,15:00,Tottenham,Arsenal,,,,,,,,
+2526,2026-02-21 Sunderland-Fulham,27,Sat,2026-02-21,2026-02-21 15:00:00,15:00,Sunderland,Fulham,,,,,,,,
+2526,2026-02-21 West Ham-Bournemouth,27,Sat,2026-02-21,2026-02-21 15:00:00,15:00,West Ham,Bournemouth,,,,,,,,
+2526,2026-02-21 Manchester City-Newcastle Utd,27,Sat,2026-02-21,2026-02-21 15:00:00,15:00,Manchester City,Newcastle Utd,,,,,,,,
+2526,2026-02-21 Chelsea-Burnley,27,Sat,2026-02-21,2026-02-21 15:00:00,15:00,Chelsea,Burnley,,,,,,,,
+2526,2026-02-21 Crystal Palace-Wolves,27,Sat,2026-02-21,2026-02-21 15:00:00,15:00,Crystal Palace,Wolves,,,,,,,,
+2526,2026-02-21 Brentford-Brighton,27,Sat,2026-02-21,2026-02-21 15:00:00,15:00,Brentford,Brighton,,,,,,,,
+2526,2026-02-21 Aston Villa-Leeds United,27,Sat,2026-02-21,2026-02-21 15:00:00,15:00,Aston Villa,Leeds United,,,,,,,,
+2526,2026-02-28 Arsenal-Chelsea,28,Sat,2026-02-28,2026-02-28 15:00:00,15:00,Arsenal,Chelsea,,,,,,,,
+2526,2026-02-28 Bournemouth-Sunderland,28,Sat,2026-02-28,2026-02-28 15:00:00,15:00,Bournemouth,Sunderland,,,,,,,,
+2526,2026-02-28 Brighton-Nott'ham Forest,28,Sat,2026-02-28,2026-02-28 15:00:00,15:00,Brighton,Nott'ham Forest,,,,,,,,
+2526,2026-02-28 Burnley-Brentford,28,Sat,2026-02-28,2026-02-28 15:00:00,15:00,Burnley,Brentford,,,,,,,,
+2526,2026-02-28 Manchester Utd-Crystal Palace,28,Sat,2026-02-28,2026-02-28 15:00:00,15:00,Manchester Utd,Crystal Palace,,,,,,,,
+2526,2026-02-28 Leeds United-Manchester City,28,Sat,2026-02-28,2026-02-28 15:00:00,15:00,Leeds United,Manchester City,,,,,,,,
+2526,2026-02-28 Liverpool-West Ham,28,Sat,2026-02-28,2026-02-28 15:00:00,15:00,Liverpool,West Ham,,,,,,,,
+2526,2026-02-28 Newcastle Utd-Everton,28,Sat,2026-02-28,2026-02-28 15:00:00,15:00,Newcastle Utd,Everton,,,,,,,,
+2526,2026-02-28 Fulham-Tottenham,28,Sat,2026-02-28,2026-02-28 15:00:00,15:00,Fulham,Tottenham,,,,,,,,
+2526,2026-02-28 Wolves-Aston Villa,28,Sat,2026-02-28,2026-02-28 15:00:00,15:00,Wolves,Aston Villa,,,,,,,,
+2526,2026-03-04 Bournemouth-Brentford,29,Wed,2026-03-04,2026-03-04 20:00:00,20:00,Bournemouth,Brentford,,,,,,,,
+2526,2026-03-04 Brighton-Arsenal,29,Wed,2026-03-04,2026-03-04 20:00:00,20:00,Brighton,Arsenal,,,,,,,,
+2526,2026-03-04 Everton-Burnley,29,Wed,2026-03-04,2026-03-04 20:00:00,20:00,Everton,Burnley,,,,,,,,
+2526,2026-03-04 Aston Villa-Chelsea,29,Wed,2026-03-04,2026-03-04 20:00:00,20:00,Aston Villa,Chelsea,,,,,,,,
+2526,2026-03-04 Fulham-West Ham,29,Wed,2026-03-04,2026-03-04 20:00:00,20:00,Fulham,West Ham,,,,,,,,
+2526,2026-03-04 Leeds United-Sunderland,29,Wed,2026-03-04,2026-03-04 20:00:00,20:00,Leeds United,Sunderland,,,,,,,,
+2526,2026-03-04 Manchester City-Nott'ham Forest,29,Wed,2026-03-04,2026-03-04 20:00:00,20:00,Manchester City,Nott'ham Forest,,,,,,,,
+2526,2026-03-04 Newcastle Utd-Manchester Utd,29,Wed,2026-03-04,2026-03-04 20:00:00,20:00,Newcastle Utd,Manchester Utd,,,,,,,,
+2526,2026-03-04 Tottenham-Crystal Palace,29,Wed,2026-03-04,2026-03-04 20:00:00,20:00,Tottenham,Crystal Palace,,,,,,,,
+2526,2026-03-04 Wolves-Liverpool,29,Wed,2026-03-04,2026-03-04 20:00:00,20:00,Wolves,Liverpool,,,,,,,,
+2526,2026-03-14 Crystal Palace-Leeds United,30,Sat,2026-03-14,2026-03-14 15:00:00,15:00,Crystal Palace,Leeds United,,,,,,,,
+2526,2026-03-14 Arsenal-Everton,30,Sat,2026-03-14,2026-03-14 15:00:00,15:00,Arsenal,Everton,,,,,,,,
+2526,2026-03-14 Brentford-Wolves,30,Sat,2026-03-14,2026-03-14 15:00:00,15:00,Brentford,Wolves,,,,,,,,
+2526,2026-03-14 Burnley-Bournemouth,30,Sat,2026-03-14,2026-03-14 15:00:00,15:00,Burnley,Bournemouth,,,,,,,,
+2526,2026-03-14 Chelsea-Newcastle Utd,30,Sat,2026-03-14,2026-03-14 15:00:00,15:00,Chelsea,Newcastle Utd,,,,,,,,
+2526,2026-03-14 Manchester Utd-Aston Villa,30,Sat,2026-03-14,2026-03-14 15:00:00,15:00,Manchester Utd,Aston Villa,,,,,,,,
+2526,2026-03-14 Sunderland-Brighton,30,Sat,2026-03-14,2026-03-14 15:00:00,15:00,Sunderland,Brighton,,,,,,,,
+2526,2026-03-14 West Ham-Manchester City,30,Sat,2026-03-14,2026-03-14 15:00:00,15:00,West Ham,Manchester City,,,,,,,,
+2526,2026-03-14 Nott'ham Forest-Fulham,30,Sat,2026-03-14,2026-03-14 15:00:00,15:00,Nott'ham Forest,Fulham,,,,,,,,
+2526,2026-03-14 Liverpool-Tottenham,30,Sat,2026-03-14,2026-03-14 15:00:00,15:00,Liverpool,Tottenham,,,,,,,,
+2526,2026-03-21 Brighton-Liverpool,31,Sat,2026-03-21,2026-03-21 15:00:00,15:00,Brighton,Liverpool,,,,,,,,
+2526,2026-03-21 Fulham-Burnley,31,Sat,2026-03-21,2026-03-21 15:00:00,15:00,Fulham,Burnley,,,,,,,,
+2526,2026-03-21 Aston Villa-West Ham,31,Sat,2026-03-21,2026-03-21 15:00:00,15:00,Aston Villa,West Ham,,,,,,,,
+2526,2026-03-21 Bournemouth-Manchester Utd,31,Sat,2026-03-21,2026-03-21 15:00:00,15:00,Bournemouth,Manchester Utd,,,,,,,,
+2526,2026-03-21 Everton-Chelsea,31,Sat,2026-03-21,2026-03-21 15:00:00,15:00,Everton,Chelsea,,,,,,,,
+2526,2026-03-21 Wolves-Arsenal,31,Sat,2026-03-21,2026-03-21 15:00:00,15:00,Wolves,Arsenal,,,,,,,,
+2526,2026-03-21 Leeds United-Brentford,31,Sat,2026-03-21,2026-03-21 15:00:00,15:00,Leeds United,Brentford,,,,,,,,
+2526,2026-03-21 Manchester City-Crystal Palace,31,Sat,2026-03-21,2026-03-21 15:00:00,15:00,Manchester City,Crystal Palace,,,,,,,,
+2526,2026-03-21 Tottenham-Nott'ham Forest,31,Sat,2026-03-21,2026-03-21 15:00:00,15:00,Tottenham,Nott'ham Forest,,,,,,,,
+2526,2026-03-21 Newcastle Utd-Sunderland,31,Sat,2026-03-21,2026-03-21 15:00:00,15:00,Newcastle Utd,Sunderland,,,,,,,,
+2526,2026-04-11 Crystal Palace-Newcastle Utd,32,Sat,2026-04-11,2026-04-11 15:00:00,15:00,Crystal Palace,Newcastle Utd,,,,,,,,
+2526,2026-04-11 Nott'ham Forest-Aston Villa,32,Sat,2026-04-11,2026-04-11 15:00:00,15:00,Nott'ham Forest,Aston Villa,,,,,,,,
+2526,2026-04-11 Manchester Utd-Leeds United,32,Sat,2026-04-11,2026-04-11 15:00:00,15:00,Manchester Utd,Leeds United,,,,,,,,
+2526,2026-04-11 Liverpool-Fulham,32,Sat,2026-04-11,2026-04-11 15:00:00,15:00,Liverpool,Fulham,,,,,,,,
+2526,2026-04-11 Sunderland-Tottenham,32,Sat,2026-04-11,2026-04-11 15:00:00,15:00,Sunderland,Tottenham,,,,,,,,
+2526,2026-04-11 Chelsea-Manchester City,32,Sat,2026-04-11,2026-04-11 15:00:00,15:00,Chelsea,Manchester City,,,,,,,,
+2526,2026-04-11 Brentford-Everton,32,Sat,2026-04-11,2026-04-11 15:00:00,15:00,Brentford,Everton,,,,,,,,
+2526,2026-04-11 West Ham-Wolves,32,Sat,2026-04-11,2026-04-11 15:00:00,15:00,West Ham,Wolves,,,,,,,,
+2526,2026-04-11 Burnley-Brighton,32,Sat,2026-04-11,2026-04-11 15:00:00,15:00,Burnley,Brighton,,,,,,,,
+2526,2026-04-11 Arsenal-Bournemouth,32,Sat,2026-04-11,2026-04-11 15:00:00,15:00,Arsenal,Bournemouth,,,,,,,,
+2526,2026-04-18 Tottenham-Brighton,33,Sat,2026-04-18,2026-04-18 15:00:00,15:00,Tottenham,Brighton,,,,,,,,
+2526,2026-04-18 Manchester City-Arsenal,33,Sat,2026-04-18,2026-04-18 15:00:00,15:00,Manchester City,Arsenal,,,,,,,,
+2526,2026-04-18 Nott'ham Forest-Burnley,33,Sat,2026-04-18,2026-04-18 15:00:00,15:00,Nott'ham Forest,Burnley,,,,,,,,
+2526,2026-04-18 Newcastle Utd-Bournemouth,33,Sat,2026-04-18,2026-04-18 15:00:00,15:00,Newcastle Utd,Bournemouth,,,,,,,,
+2526,2026-04-18 Leeds United-Wolves,33,Sat,2026-04-18,2026-04-18 15:00:00,15:00,Leeds United,Wolves,,,,,,,,
+2526,2026-04-18 Chelsea-Manchester Utd,33,Sat,2026-04-18,2026-04-18 15:00:00,15:00,Chelsea,Manchester Utd,,,,,,,,
+2526,2026-04-18 Crystal Palace-West Ham,33,Sat,2026-04-18,2026-04-18 15:00:00,15:00,Crystal Palace,West Ham,,,,,,,,
+2526,2026-04-18 Brentford-Fulham,33,Sat,2026-04-18,2026-04-18 15:00:00,15:00,Brentford,Fulham,,,,,,,,
+2526,2026-04-18 Aston Villa-Sunderland,33,Sat,2026-04-18,2026-04-18 15:00:00,15:00,Aston Villa,Sunderland,,,,,,,,
+2526,2026-04-18 Everton-Liverpool,33,Sat,2026-04-18,2026-04-18 15:00:00,15:00,Everton,Liverpool,,,,,,,,
+2526,2026-04-25 West Ham-Everton,34,Sat,2026-04-25,2026-04-25 15:00:00,15:00,West Ham,Everton,,,,,,,,
+2526,2026-04-25 Fulham-Aston Villa,34,Sat,2026-04-25,2026-04-25 15:00:00,15:00,Fulham,Aston Villa,,,,,,,,
+2526,2026-04-25 Arsenal-Newcastle Utd,34,Sat,2026-04-25,2026-04-25 15:00:00,15:00,Arsenal,Newcastle Utd,,,,,,,,
+2526,2026-04-25 Bournemouth-Leeds United,34,Sat,2026-04-25,2026-04-25 15:00:00,15:00,Bournemouth,Leeds United,,,,,,,,
+2526,2026-04-25 Brighton-Chelsea,34,Sat,2026-04-25,2026-04-25 15:00:00,15:00,Brighton,Chelsea,,,,,,,,
+2526,2026-04-25 Wolves-Tottenham,34,Sat,2026-04-25,2026-04-25 15:00:00,15:00,Wolves,Tottenham,,,,,,,,
+2526,2026-04-25 Liverpool-Crystal Palace,34,Sat,2026-04-25,2026-04-25 15:00:00,15:00,Liverpool,Crystal Palace,,,,,,,,
+2526,2026-04-25 Manchester Utd-Brentford,34,Sat,2026-04-25,2026-04-25 15:00:00,15:00,Manchester Utd,Brentford,,,,,,,,
+2526,2026-04-25 Sunderland-Nott'ham Forest,34,Sat,2026-04-25,2026-04-25 15:00:00,15:00,Sunderland,Nott'ham Forest,,,,,,,,
+2526,2026-04-25 Burnley-Manchester City,34,Sat,2026-04-25,2026-04-25 15:00:00,15:00,Burnley,Manchester City,,,,,,,,
+2526,2026-05-02 Arsenal-Fulham,35,Sat,2026-05-02,2026-05-02 15:00:00,15:00,Arsenal,Fulham,,,,,,,,
+2526,2026-05-02 Aston Villa-Tottenham,35,Sat,2026-05-02,2026-05-02 15:00:00,15:00,Aston Villa,Tottenham,,,,,,,,
+2526,2026-05-02 Bournemouth-Crystal Palace,35,Sat,2026-05-02,2026-05-02 15:00:00,15:00,Bournemouth,Crystal Palace,,,,,,,,
+2526,2026-05-02 Brentford-West Ham,35,Sat,2026-05-02,2026-05-02 15:00:00,15:00,Brentford,West Ham,,,,,,,,
+2526,2026-05-02 Chelsea-Nott'ham Forest,35,Sat,2026-05-02,2026-05-02 15:00:00,15:00,Chelsea,Nott'ham Forest,,,,,,,,
+2526,2026-05-02 Everton-Manchester City,35,Sat,2026-05-02,2026-05-02 15:00:00,15:00,Everton,Manchester City,,,,,,,,
+2526,2026-05-02 Newcastle Utd-Brighton,35,Sat,2026-05-02,2026-05-02 15:00:00,15:00,Newcastle Utd,Brighton,,,,,,,,
+2526,2026-05-02 Wolves-Sunderland,35,Sat,2026-05-02,2026-05-02 15:00:00,15:00,Wolves,Sunderland,,,,,,,,
+2526,2026-05-02 Leeds United-Burnley,35,Sat,2026-05-02,2026-05-02 15:00:00,15:00,Leeds United,Burnley,,,,,,,,
+2526,2026-05-02 Manchester Utd-Liverpool,35,Sat,2026-05-02,2026-05-02 15:00:00,15:00,Manchester Utd,Liverpool,,,,,,,,
+2526,2026-05-09 Brighton-Wolves,36,Sat,2026-05-09,2026-05-09 15:00:00,15:00,Brighton,Wolves,,,,,,,,
+2526,2026-05-09 Burnley-Aston Villa,36,Sat,2026-05-09,2026-05-09 15:00:00,15:00,Burnley,Aston Villa,,,,,,,,
+2526,2026-05-09 Fulham-Bournemouth,36,Sat,2026-05-09,2026-05-09 15:00:00,15:00,Fulham,Bournemouth,,,,,,,,
+2526,2026-05-09 Crystal Palace-Everton,36,Sat,2026-05-09,2026-05-09 15:00:00,15:00,Crystal Palace,Everton,,,,,,,,
+2526,2026-05-09 Liverpool-Chelsea,36,Sat,2026-05-09,2026-05-09 15:00:00,15:00,Liverpool,Chelsea,,,,,,,,
+2526,2026-05-09 West Ham-Arsenal,36,Sat,2026-05-09,2026-05-09 15:00:00,15:00,West Ham,Arsenal,,,,,,,,
+2526,2026-05-09 Sunderland-Manchester Utd,36,Sat,2026-05-09,2026-05-09 15:00:00,15:00,Sunderland,Manchester Utd,,,,,,,,
+2526,2026-05-09 Tottenham-Leeds United,36,Sat,2026-05-09,2026-05-09 15:00:00,15:00,Tottenham,Leeds United,,,,,,,,
+2526,2026-05-09 Nott'ham Forest-Newcastle Utd,36,Sat,2026-05-09,2026-05-09 15:00:00,15:00,Nott'ham Forest,Newcastle Utd,,,,,,,,
+2526,2026-05-09 Manchester City-Brentford,36,Sat,2026-05-09,2026-05-09 15:00:00,15:00,Manchester City,Brentford,,,,,,,,
+2526,2026-05-17 Chelsea-Tottenham,37,Sun,2026-05-17,2026-05-17 15:00:00,15:00,Chelsea,Tottenham,,,,,,,,
+2526,2026-05-17 Arsenal-Burnley,37,Sun,2026-05-17,2026-05-17 15:00:00,15:00,Arsenal,Burnley,,,,,,,,
+2526,2026-05-17 Aston Villa-Liverpool,37,Sun,2026-05-17,2026-05-17 15:00:00,15:00,Aston Villa,Liverpool,,,,,,,,
+2526,2026-05-17 Bournemouth-Manchester City,37,Sun,2026-05-17,2026-05-17 15:00:00,15:00,Bournemouth,Manchester City,,,,,,,,
+2526,2026-05-17 Brentford-Crystal Palace,37,Sun,2026-05-17,2026-05-17 15:00:00,15:00,Brentford,Crystal Palace,,,,,,,,
+2526,2026-05-17 Manchester Utd-Nott'ham Forest,37,Sun,2026-05-17,2026-05-17 15:00:00,15:00,Manchester Utd,Nott'ham Forest,,,,,,,,
+2526,2026-05-17 Leeds United-Brighton,37,Sun,2026-05-17,2026-05-17 15:00:00,15:00,Leeds United,Brighton,,,,,,,,
+2526,2026-05-17 Newcastle Utd-West Ham,37,Sun,2026-05-17,2026-05-17 15:00:00,15:00,Newcastle Utd,West Ham,,,,,,,,
+2526,2026-05-17 Wolves-Fulham,37,Sun,2026-05-17,2026-05-17 15:00:00,15:00,Wolves,Fulham,,,,,,,,
+2526,2026-05-17 Everton-Sunderland,37,Sun,2026-05-17,2026-05-17 15:00:00,15:00,Everton,Sunderland,,,,,,,,
+2526,2026-05-24 Liverpool-Brentford,38,Sun,2026-05-24,2026-05-24 16:00:00,16:00,Liverpool,Brentford,,,,,,,,
+2526,2026-05-24 Nott'ham Forest-Bournemouth,38,Sun,2026-05-24,2026-05-24 16:00:00,16:00,Nott'ham Forest,Bournemouth,,,,,,,,
+2526,2026-05-24 Manchester City-Aston Villa,38,Sun,2026-05-24,2026-05-24 16:00:00,16:00,Manchester City,Aston Villa,,,,,,,,
+2526,2026-05-24 Fulham-Newcastle Utd,38,Sun,2026-05-24,2026-05-24 16:00:00,16:00,Fulham,Newcastle Utd,,,,,,,,
+2526,2026-05-24 Sunderland-Chelsea,38,Sun,2026-05-24,2026-05-24 16:00:00,16:00,Sunderland,Chelsea,,,,,,,,
+2526,2026-05-24 Burnley-Wolves,38,Sun,2026-05-24,2026-05-24 16:00:00,16:00,Burnley,Wolves,,,,,,,,
+2526,2026-05-24 Brighton-Manchester Utd,38,Sun,2026-05-24,2026-05-24 16:00:00,16:00,Brighton,Manchester Utd,,,,,,,,
+2526,2026-05-24 Tottenham-Everton,38,Sun,2026-05-24,2026-05-24 16:00:00,16:00,Tottenham,Everton,,,,,,,,
+2526,2026-05-24 Crystal Palace-Arsenal,38,Sun,2026-05-24,2026-05-24 16:00:00,16:00,Crystal Palace,Arsenal,,,,,,,,
+2526,2026-05-24 West Ham-Leeds United,38,Sun,2026-05-24,2026-05-24 16:00:00,16:00,West Ham,Leeds United,,,,,,,,
